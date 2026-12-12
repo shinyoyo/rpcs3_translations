@@ -1146,30 +1146,36 @@ Hodnoty nad 100 % môžu znížiť kvalitu zvuku.</translation>
     </message>
     <message>
         <location filename="rpcs3/rpcs3qt/tooltips.h" line="77"/>
+        <source>Controls the volume of your microphone as heard by other players in voice chat.
+Values above 100% might cause clipping.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="78"/>
         <source>Enables audio buffering, which reduces crackle/stutter but increases audio latency.</source>
         <translation>Povolí audio buffering, ktorý znižuje praskanie/sekanie, ale zvyšuje latenciu zvuku.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="78"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="79"/>
         <source>Target buffer duration in milliseconds.
 Higher values make the buffering algorithm&apos;s job easier, but may introduce noticeable audio latency.</source>
         <translation>Cieľová dĺžka bufferu v milisekundách.
 Vyššie hodnoty uľahčujú prácu algoritmu bufferingu, ale môžu zaviesť citeľnú latenciu zvuku.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="79"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="80"/>
         <source>Enables time stretching - requires buffering to be enabled.
 Reduces crackle/stutter further, but may cause a very noticeable reduction in audio quality on slower CPUs.</source>
         <translation>Povolí time stretching - vyžaduje povolený buffering.
 Ďalej znižuje praskanie/sekanie, ale na pomalších CPU môže spôsobiť veľmi citeľné zníženie kvality zvuku.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="80"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="81"/>
         <source>Buffer fill level (in percentage) below which time stretching will start.</source>
         <translation>Úroveň naplnenia bufferu (v percentách), pod ktorou sa spustí time stretching.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="81"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="82"/>
         <source>Standard should be used for most games.
 SingStar emulates a SingStar device and should be used with SingStar games.
 Real SingStar should only be used with a REAL SingStar device with SingStar games.
@@ -1180,17 +1186,17 @@ Real SingStar by sa mal používať len so SKUTOČNÝM zariadením SingStar so h
 Rocksmith by sa mal používať s donglom Rocksmith.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="85"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="86"/>
         <source>Interpreter (slow). Try this if PPU Recompiler (LLVM) doesn&apos;t work.</source>
         <translation>Interpreter (pomalý). Skús toto, ak PPU Recompiler (LLVM) nefunguje.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="86"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="87"/>
         <source>Alternative interpreter (slow). May be faster than static interpreter. Try this if PPU Recompiler (LLVM) doesn&apos;t work.</source>
         <translation>Alternatívny interpreter (pomalý). Môže byť rýchlejší ako statický interpreter. Skús toto, ak PPU Recompiler (LLVM) nefunguje.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="87"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="88"/>
         <source>Recompiles and caches the game&apos;s PPU code using the LLVM Recompiler once before running it for the first time.
 This is by far the fastest option and should always be used.
 Should you face compatibility issues, fall back to one of the Interpreters and retry.
@@ -1201,7 +1207,7 @@ Ak narazíš na problémy s kompatibilitou, prejdi na niektorý z Interpreterov 
 Ak si nie si istý, použi túto možnosť.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="88"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="89"/>
         <source>Searches the game&apos;s directory and precompiles extra PPU and SPU modules during boot.
 If disabled, these modules will only be compiled when needed. Depending on the game, this might interrupt the gameplay unexpectedly and possibly frequently.
 Only disable this if you want to get ingame more quickly.</source>
@@ -1210,17 +1216,17 @@ Ak je táto možnosť zakázaná, tieto moduly sa skompilujú až vtedy, keď bu
 Toto zakáž len vtedy, ak sa chceš rýchlejšie dostať do hry.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="89"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="90"/>
         <source>Interpreter (slow). Try this if SPU Recompiler (LLVM) doesn&apos;t work.</source>
         <translation>Interpreter (pomalý). Skús to, ak SPU Recompiler (LLVM) nefunguje.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="90"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="91"/>
         <source>Alternative interpreter (slow). May be faster than static interpreter. Try this if SPU Recompiler (LLVM) doesn&apos;t work.</source>
         <translation>Alternatívny interpreter (pomalý). Môže byť rýchlejší ako statický interpreter. Skús to, ak SPU Recompiler (LLVM) nefunguje.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="91"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="92"/>
         <source>Recompiles the game&apos;s SPU code using the ASMJIT Recompiler.
 This is the fast option with very good compatibility.
 If unsure, use this option.</source>
@@ -1229,7 +1235,7 @@ Toto je rýchla možnosť s veľmi dobrou kompatibilitou.
 Ak si nie si istý, použi túto možnosť.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="92"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="93"/>
         <source>Recompiles and caches the game&apos;s SPU code using the LLVM Recompiler before running which adds extra start-up time.
 This is the fastest option with very good compatibility.
 If you experience issues, use the ASMJIT Recompiler.</source>
@@ -1238,7 +1244,7 @@ Toto je najrýchlejšia možnosť s veľmi dobrou kompatibilitou.
 Ak máš problémy, použi ASMJIT Recompiler.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="93"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="94"/>
         <source>Control accuracy to SPU float vectors processing.
 Fixes bugs in various games at the cost of performance.
 This setting is only applied when SPU Decoder is set to Dynamic or LLVM.</source>
@@ -1247,7 +1253,7 @@ Opravuje chyby v rôznych hrách za cenu výkonu.
 Toto nastavenie sa použije len vtedy, keď je SPU Decoder nastavený na Dynamic alebo LLVM.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="94"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="95"/>
         <source>Control how RPCS3 utilizes the threads of your system.
 Each option heavily depends on the game and on your CPU. It&apos;s recommended to try each option to find out which performs the best.
 Changing the thread scheduler is not supported on CPUs with less than 12 threads.</source>
@@ -1256,7 +1262,7 @@ Každá možnosť silno závisí od hry a od tvojho CPU. Odporúča sa vyskúša
 Zmena plánovača vlákien nie je podporovaná na CPU s menej ako 12 vláknami.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="95"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="96"/>
         <source>Try to detect loop conditions in SPU kernels and use them as scheduling hints.
 Improves performance and reduces CPU usage.
 May cause severe audio stuttering in rare cases.</source>
@@ -1265,14 +1271,14 @@ Zlepšuje výkon a znižuje využitie CPU.
 V zriedkavých prípadoch môže spôsobiť vážne trhanie zvuku.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="96"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="97"/>
         <source>This option controls the SPU analyser, particularly the size of compiled units. The Mega and Giga modes may improve performance by tying smaller units together, decreasing the number of compiled units but increasing their size.
 Use the Safe mode for maximum compatibility.</source>
         <translation>Táto možnosť ovláda SPU analyzátor, najmä veľkosť skompilovaných jednotiek. Režimy Mega a Giga môžu zlepšiť výkon spájaním menších jednotiek dohromady, čím sa zníži počet skompilovaných jednotiek, ale zvýši sa ich veľkosť.
 Pre maximálnu kompatibilitu použi režim Safe.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="97"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="98"/>
         <source>Some SPU stages are sensitive to race conditions and allowing a limited number at a time helps alleviate performance stalls.
 Setting this to a smaller value might improve performance and reduce stuttering in some games.
 Leave this on auto if performance is negatively affected when setting a small value.</source>
@@ -1281,7 +1287,7 @@ Nastavenie tejto hodnoty na menšiu môže v niektorých hrách zlepšiť výkon
 Ak je výkon negatívne ovplyvnený pri nastavení malej hodnoty, ponechaj toto na auto.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="98"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="99"/>
         <source>Reduces CPU usage and power consumption, improving battery life on mobile devices. (0 means disabled)
 Higher values cause a more pronounced effect, but may cause audio or performance issues. A value of 50 or less is recommended.
 This option forces an FPS limit because it&apos;s active when framerate is stable.
@@ -1292,7 +1298,7 @@ Táto možnosť vynucuje limit FPS, pretože je aktívna, keď je snímkovacia f
 Čím je hra menej náročná na hardvér, tým viac energie ušetrí. (kým sa nedosiahne bariéra počtu preempcií)</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="99"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="100"/>
         <source>Give PPUs an execution advantage when the SPUs are using reservations.
 This setting is recommended only for a few game for improving performance.
 DO NOT use it without being advised to due to potential performance degradation.</source>
@@ -1301,7 +1307,7 @@ Toto nastavenie sa odporúča len pri niekoľkých hrách na zlepšenie výkonu.
 NEPOUŽÍVAJ ho bez odporúčania, môže zhoršiť výkon.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="100"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="101"/>
         <source>Accurately emulates SPU reservations.
 Disabling it can greatly improve performance.
 Stability may be compromised in some games but not in others, disable only if advised.</source>
@@ -1310,18 +1316,18 @@ Jej vypnutie môže výrazne zlepšiť výkon.
 Stabilita môže byť v niektorých hrách narušená, v iných nie, vypni ju len ak ti to niekto odporučí.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="101"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="102"/>
         <source>Compensate for hardware MMIO SPU performance not having thread delays by slowing down PPU instead.
 Enable only if advised.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="105"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="106"/>
         <source>Leave this enabled unless you are a developer.</source>
         <translation>Ponechaj toto povolené, pokiaľ nie si vývojár.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="106"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="107"/>
         <source>Creates PPU logs.
 Only useful to developers.
 Never use this.</source>
@@ -1330,7 +1336,7 @@ Užitočné len pre vývojárov.
 Nikdy toto nepoužívaj.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="107"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="108"/>
         <source>Creates SPU logs.
 Only useful to developers.
 Never use this.</source>
@@ -1339,7 +1345,7 @@ Užitočné len pre vývojárov.
 Nikdy toto nepoužívaj.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="108"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="109"/>
         <source>Creates MFC logs.
 Only useful to developers.
 Never use this.</source>
@@ -1348,60 +1354,60 @@ Užitočné len pre vývojárov.
 Nikdy toto nepoužívaj.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="109"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="110"/>
         <source>Sets special MXCSR flags to debug errors in SSE operations.
 Accelerates PPU performance at the cost of accuracy.</source>
         <translation>Nastaví špeciálne príznaky MXCSR na ladenie chýb v operáciách SSE.
 Zrýchli výkon PPU na úkor presnosti.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="110"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="111"/>
         <source>Accurately set Saturation Bit values in PPU backends.
 If unsure, do not modify this setting.</source>
         <translation>Presne nastaví hodnoty Saturation Bit v PPU backendoch.
 Ak si nie si istý, toto nastavenie neupravuj.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="111"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="112"/>
         <source>Respect Non-Java Mode Bit values for vector ops in PPU backends.
 If unsure, do not modify this setting.</source>
         <translation>Rešpektuje hodnoty Non-Java Mode Bit pre vektorové operácie v PPU backendoch.
 Ak si nie si istý, toto nastavenie neupravuj.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="112"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="113"/>
         <source>Accurately set NaN results in vector instructions in PPU backends.
 If unsure, do not modify this setting.</source>
         <translation>Presne nastaví výsledky NaN vo vektorových inštrukciách v PPU backendoch.
 Ak si nie si istý, toto nastavenie neupravuj.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="113"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="114"/>
         <source>Accurately set FPCC Bits in PPU backends.
 If unsure, do not modify this setting.</source>
         <translation>Presne nastaví FPCC Bity v PPU backendoch.
 Ak si nie si istý, toto nastavenie neupravuj.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="114"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="115"/>
         <source>Accurately processes PPU DCBZ instruction.
 In addition, when combined with Accurate SPU DMA, SPU PUT cache line accesses will be processed atomically.</source>
         <translation>Presne spracúva PPU DCBZ inštrukciu.
 Navyše, v kombinácii s Accurate SPU DMA sa prístupy k SPU PUT cache riadkom budú spracúvať atomicky.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="115"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="116"/>
         <source>Forces delaying any odd MFC command, waits for at least 2 pending commands to execute them in a random order.
 Severely degrades performance! If unsure, don&apos;t use this option.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="116"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="117"/>
         <source>Allows to hook some functions like &apos;memcpy&apos; replacing them with high-level implementations. May do nothing or break things. Experimental.</source>
         <translation>Umožňuje napojiť niektoré funkcie ako &apos;memcpy&apos; a nahradiť ich vysokoúrovňovými implementáciami. Môže nerobiť nič alebo niečo pokaziť. Experimentálne.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="117"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="118"/>
         <source>Enables use of classic OpenGL buffers which allows capturing tools to work with RPCS3 e.g RenderDoc.
 Also allows Vulkan to use debug markers for nicer Renderdoc captures.
 If unsure, don&apos;t use this option.</source>
@@ -1410,7 +1416,7 @@ Tiež umožňuje Vulkanu používať debug markery pre krajšie Renderdoc zachyt
 Ak si nie si istý, túto možnosť nepoužívaj.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="118"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="119"/>
         <source>Only useful when debugging differences in GPU hardware.
 Not necessary for average users.
 If unsure, don&apos;t use this option.</source>
@@ -1419,7 +1425,7 @@ Pre bežných používateľov nie je potrebné.
 Ak si nie si istý, túto možnosť nepoužívaj.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="119"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="120"/>
         <source>Enables the selected API&apos;s inbuilt debugging functionality.
 Will cause severe performance degradation especially with Vulkan.
 Only useful to developers.
@@ -1430,14 +1436,14 @@ Užitočné len pre vývojárov.
 Ak si nie si istý, túto možnosť nepoužívaj.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="120"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="121"/>
         <source>Provides a graphical overlay of various debugging information.
 If unsure, don&apos;t use this option.</source>
         <translation>Poskytuje grafický overlay s rôznymi ladiacimi informáciami.
 Ak si nie si istý, túto možnosť nepoužívaj.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="121"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="122"/>
         <source>Provides a graphical overlay with pad input values for player 1.
 This is only shown if the debug overlay is disabled.
 If unsure, don&apos;t use this option.</source>
@@ -1446,7 +1452,7 @@ Toto sa zobrazí iba ak je debug overlay zakázaný.
 Ak si nie si istý, túto možnosť nepoužívaj.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="122"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="123"/>
         <source>Provides a graphical overlay with mouse input values.
 This is only shown if the other debug overlays are disabled.
 If unsure, don&apos;t use this option.</source>
@@ -1455,21 +1461,21 @@ Toto sa zobrazí iba ak sú ostatné debug overlaye zakázané.
 Ak si nie si istý, túto možnosť nepoužívaj.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="123"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="124"/>
         <source>Dump game shaders to file. Only useful to developers.
 If unsure, don&apos;t use this option.</source>
         <translation>Vypíše shadery hry do súboru. Užitočné len pre vývojárov.
 Ak si nie si istý, túto možnosť nepoužívaj.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="124"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="125"/>
         <source>Disables running occlusion queries. Minor to moderate performance boost.
 Might introduce issues with broken occlusion e.g missing geometry and extreme pop-in.</source>
         <translation>Zakáže spúšťanie occlusion queries. Menšie až mierne zvýšenie výkonu.
 Môže priniesť problémy s pokazenou oklúziou, napr. chýbajúcou geometriou a extrémnym pop-inom.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="125"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="126"/>
         <source>Controls how RPCS3 resolves render targets where color and depth alias the same memory. Auto is recommended for most games.
 · Auto is the existing behavior, biased toward depth.
 · Prefer Color keeps the color binding when color-write is enabled and depth-write is not. Fixes missing geometry in some deferred renderers (e.g. Starhawk) at the cost of skipping depth test for that draw.
@@ -1480,14 +1486,14 @@ Môže priniesť problémy s pokazenou oklúziou, napr. chýbajúcou geometriou 
 · Prefer Depth je zatiaľ to isté ako Auto.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="126"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="127"/>
         <source>Disables all video output and PS3 graphical rendering.
 Its only use case is to evaluate performance on CELL for development.</source>
         <translation>Zakáže všetok video výstup a PS3 grafický rendering.
 Jeho jediným použitím je vyhodnotenie výkonu na CELL pre účely vývoja.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="127"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="128"/>
         <source>Forces emulation of all blit and image manipulation operations on the CPU.
 Requires &apos;Write Color Buffers&apos; option to also be enabled in most cases to avoid missing graphics.
 Significantly degrades performance but is more accurate in some cases.
@@ -1498,29 +1504,29 @@ Výrazne znižuje výkon, ale v niektorých prípadoch je presnejšia.
 Toto nastavenie prepíše možnosť &apos;GPU texture scaling&apos;.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="128"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="129"/>
         <source>Disables the custom Vulkan memory allocator and reverts to direct calls to VkAllocateMemory/VkFreeMemory.</source>
         <translation>Zakáže vlastný Vulkan alokátor pamäte a vráti sa k priamym volaniam VkAllocateMemory/VkFreeMemory.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="129"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="130"/>
         <source>Disables RSX FIFO optimizations completely. Draws are processed as they are received by the DMA puller.</source>
         <translation>Úplne zakáže RSX FIFO optimalizácie. Vykreslenia sa spracúvajú tak, ako ich prijíma DMA puller.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="130"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="131"/>
         <source>Force all texture transfer, scaling and conversion operations on the GPU.
 May cause texture corruption in some cases.</source>
         <translation>Vynúti všetky operácie prenosu, škálovania a konverzie textúr na GPU.
 V niektorých prípadoch môže spôsobiť poškodenie textúr.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="131"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="132"/>
         <source>Forces texture flushing even in situations where it is not necessary/correct. Known to cause visual artifacts, but useful for debugging certain texture cache issues.</source>
         <translation>Vynucuje flushovanie textúr aj v situáciách, keď to nie je potrebné/správne. Je známe, že spôsobuje vizuálne artefakty, ale je užitočné pri ladení niektorých problémov s cache textúr.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="132"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="133"/>
         <source>Shows the game in a VR headset through an OpenXR runtime like SteamVR or the Meta Quest Link app. Requires the Vulkan or OpenGL renderer.
 Virtual Screen shows a flat screen in front of you.
 Virtual Screen (3D) also shows each eye its own image in games with 3D support (enable 3D Support for this).
@@ -1529,7 +1535,7 @@ The headset has to be connected to the same GPU that RPCS3 uses.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="133"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="134"/>
         <source>Sets the 3D stereo rendering mode (only available in custom configurations with a default resolution of 720p).
 Anaglyph uses different colors for each eye, which can then be filtered with certain glasses.
 Side-by-Side is more commonly supported by VR viewer apps.
@@ -1540,52 +1546,52 @@ Side-by-Side je bežnejšie podporovaný VR prehliadačovými aplikáciami.
 Over-Under je bližšie k natívnemu stereo výstupu, ale je menej bežne podporovaný.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="134"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="135"/>
         <source>When enabled, PPU atomic operations will operate on entire cache line data, as opposed to a single 64bit block of memory when disabled.
 Numerical values control whether or not to enable the accurate version based on the atomic operation&apos;s length.</source>
         <translation>Keď je táto možnosť povolená, PPU atomické operácie budú pracovať s dátami celého cache riadka, na rozdiel od jediného 64-bitového bloku pamäte, keď je zakázaná.
 Numerické hodnoty riadia, či sa má alebo nemá povoliť presná verzia na základe dĺžky atomickej operácie.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="135"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="136"/>
         <source>Measure certain events and print a chart after the emulator is stopped. Don&apos;t enable if not asked to.</source>
         <translation>Meria určité udalosti a po zastavení emulátora vypíše graf. Nepovoľuj, ak ťa o to nepožiadali.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="136"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="137"/>
         <source>Affects maximum amount of PPU threads running concurrently, the value of 1 has very low compatibility with games.
 2 is the default, if unsure do not modify this setting.</source>
         <translation>Ovplyvňuje maximálny počet súbežne bežiacich PPU vlákien, hodnota 1 má veľmi nízku kompatibilitu s hrami.
 2 je predvolená, ak si nie si istý, toto nastavenie neupravuj.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="137"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="138"/>
         <source>Disables use of hardware-native color-space remapping formats such as _sRGB and _SNORM suffixes.
 Disabling this option increases accuracy compared to PS3 but can also introduce some noise due to how the software emulation works.</source>
         <translation>Zakáže používanie hardvérovo natívnych formátov premapovania farebného priestoru, ako sú prípony _sRGB a _SNORM.
 Zakázanie tejto možnosti zvyšuje presnosť v porovnaní s PS3, ale môže tiež priniesť určitý šum kvôli tomu, ako funguje softvérová emulácia.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="138"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="139"/>
         <source>Force use of programmable blending for backends that support the feature.
 Purely a debugging option, you don&apos;t stand to gain anything by enabling this.</source>
         <translation>Vynúti programovateľné miešanie pre backendy, ktoré túto funkciu podporujú.
 Čisto ladiaca voľba, jej zapnutím nič nezískaš.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="139"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="140"/>
         <source>Renders native HUD within the game window that can interact with game controllers.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="143"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="144"/>
         <source>Activate Feral Interactive&apos;s GameMode.
 This is a series of CPU and GPU optimizations and can potentially benefit game performance on some systems.</source>
         <translation>Aktivuje GameMode od Feral Interactive&apos;s.
 Ide o sériu optimalizácií CPU a GPU a môže potenciálne zlepšiť výkon hier na niektorých systémoch.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="144"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="145"/>
         <source>This requires Feral Interactive&apos;s GameMode to be installed.
 GameMode is a series of CPU and GPU optimizations and can potentially benefit game performance on some systems.
 To install GameMode for your specific Linux distribution, go to the GitHub page:https://github.com/FeralInteractive/gamemode.</source>
@@ -1594,12 +1600,12 @@ GameMode je séria optimalizácií CPU a GPU a môže potenciálne zlepšiť vý
 Na inštaláciu GameMode pre tvoju konkrétnu distribúciu Linuxu prejdi na stránku GitHub:https://github.com/FeralInteractive/gamemode.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="145"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="146"/>
         <source>Automatically close RPCS3 when closing a game, or when a game closes itself.</source>
         <translation>Automaticky zatvorí RPCS3 pri zatvorení hry alebo keď sa hra zatvorí sama.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="146"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="147"/>
         <source>Automatically pause emulation when RPCS3 loses its focus or the application is inactive in order to save power and reduce CPU usage.
 Do note that emulation pausing in general is not perfect and may not be compatible with all games.
 Although it currently also pauses gameplay, it is not recommended to rely on it as this behavior may be changed in the future and it is not the purpose of this setting.</source>
@@ -1608,19 +1614,19 @@ Maj na pamäti, že pozastavenie emulácie vo všeobecnosti nie je dokonalé a n
 Hoci momentálne pozastaví aj hranie, neodporúča sa na to spoliehať, keďže toto správanie sa môže v budúcnosti zmeniť a nie je to účelom tohto nastavenia.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="147"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="148"/>
         <source>Automatically puts the game window in fullscreen.
 Double click on the game window or press Alt+Enter to toggle fullscreen and windowed mode.</source>
         <translation>Automaticky prepne okno hry do režimu celej obrazovky.
 Dvojklikom na okno hry alebo stlačením Alt+Enter prepneš medzi režimom celej obrazovky a režimom v okne.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="148"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="149"/>
         <source>Automatically opens Big Picture Mode&apos;s controller-friendly game grid when RPCS3 starts.</source>
         <translation>Pri spustení RPCS3 automaticky otvorí mriežku hier režimu Big Picture prispôsobenú ovládaču.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="149"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="150"/>
         <source>Prevent the display from sleeping while a game is running.
 This requires the org.freedesktop.ScreenSaver D-Bus service on Linux.
 This option will be disabled if the current platform does not support display sleep control.</source>
@@ -1629,38 +1635,38 @@ Toto vyžaduje na Linuxe službu D-Bus org.freedesktop.ScreenSaver.
 Táto možnosť bude zakázaná, ak aktuálna platforma nepodporuje ovládanie uspatia displeja.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="150"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="151"/>
         <source>Configure the game window title.
 Changing this and/or adding the framerate may cause buggy or outdated recording software to not notice RPCS3.</source>
         <translation>Nastav titulok okna hry.
 Zmena tohto a/alebo pridanie snímkovej frekvencie môže spôsobiť, že chybný alebo zastaraný nahrávací softvér nezaznamená RPCS3.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="151"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="152"/>
         <source>Automatically resizes the game window on boot.
 This does not change the internal game resolution.</source>
         <translation>Automaticky zmení veľkosť okna hry pri spustení.
 Toto nezmení interné rozlíšenie hry.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="152"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="153"/>
         <source>Show trophy pop-ups when a trophy is unlocked.</source>
         <translation>Zobrazí vyskakovacie okná trofejí pri odomknutí trofeje.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="153"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="154"/>
         <source>Show RPCN friend list pop-ups.</source>
         <translation>Zobrazí vyskakovacie okná zoznamu priateľov RPCN.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="154"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="155"/>
         <source>Disables the activation of fullscreen mode per double-click while the game screen is active.
 Check this if you want to play with mouse and keyboard (for example with UCR).</source>
         <translation>Zakáže aktiváciu režimu celej obrazovky dvojklikom, kým je obrazovka hry aktívna.
 Zaškrtni toto, ak chceš hrať s myšou a klávesnicou (napríklad s UCR).</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="155"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="156"/>
         <source>Disables keyboard hotkeys such as Ctrl+S, Ctrl+E, Ctrl+R, Ctrl+P while the game screen is active.
 This does not include Ctrl+L (hide and lock mouse) and Alt+Enter (toggle fullscreen).
 Check this if you want to play with mouse and keyboard.</source>
@@ -1669,7 +1675,7 @@ Toto nezahŕňa Ctrl+L (skryť a uzamknúť myš) a Alt+Enter (prepnúť celú o
 Zaškrtni toto, ak chceš hrať s myšou a klávesnicou.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="156"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="157"/>
         <source>Limits the maximum number of threads used for the initial PPU and SPU module compilation.
 Lower this in order to increase performance of other open applications.
 The default uses all available threads.</source>
@@ -1678,83 +1684,83 @@ Zníž toto, aby si zvýšil výkon ostatných otvorených aplikácií.
 Predvolené nastavenie využíva všetky dostupné vlákna.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="157"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="158"/>
         <source>Shows the mouse cursor when the fullscreen mode is active.
 Currently this may not work every time.</source>
         <translation>Zobrazí kurzor myši, keď je aktívny režim celej obrazovky.
 Momentálne to nemusí fungovať vždy.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="158"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="159"/>
         <source>Locks the mouse cursor to the center when the fullscreen mode is active.</source>
         <translation>Uzamkne kurzor myši na stred, keď je aktívny režim celej obrazovky.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="159"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="160"/>
         <source>Hides the mouse cursor if no mouse movement is detected for the configured time.</source>
         <translation>Skryje kurzor myši, ak sa počas nastaveného času nezistí žiadny pohyb myši.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="160"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="161"/>
         <source>Shows &apos;Compiling shaders&apos; hint using the native overlay.</source>
         <translation>Zobrazí nápovedu &apos;Kompilujú sa shadery&apos; pomocou natívneho overlay.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="161"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="162"/>
         <source>Shows &apos;Compiling PPU modules&apos; hint using the native overlay.</source>
         <translation>Zobrazí nápovedu &apos;Kompilujú sa PPU moduly&apos; pomocou natívneho overlay.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="162"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="163"/>
         <source>Shows autosave/autoload hint using the native overlay.</source>
         <translation>Zobrazí nápovedu automatického ukladania/načítania pomocou natívneho overlay.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="163"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="164"/>
         <source>Shows pressure intensity toggle hint using the native overlay.</source>
         <translation>Zobrazí nápovedu prepínania intenzity tlaku pomocou natívneho overlay.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="164"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="165"/>
         <source>Shows analog limiter toggle hint using the native overlay.</source>
         <translation>Zobrazí nápovedu prepínania analógového obmedzovača pomocou natívneho overlay.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="165"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="166"/>
         <source>Shows mouse and keyboard toggle hint using the native overlay.</source>
         <translation>Zobrazí nápovedu prepínania myši a klávesnice pomocou natívneho overlay.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="166"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="167"/>
         <source>Shows fatal error hints using the native overlay.</source>
         <translation>Zobrazuje tipy pri fatálnych chybách pomocou natívneho overlay.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="167"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="168"/>
         <source>Shows screenshot and recording hints using the native overlay.</source>
         <translation>Zobrazuje rady k snímkam obrazovky a nahrávaniu pomocou natívneho overlay.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="168"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="169"/>
         <source>Shows the Qt On-Screen-Keyboard instead of the native overlay.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="169"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="170"/>
         <source>Enables use of recursive scan on subfolders when scanning games from the selected folder.
 When disabled, games are scanned only on the selected folder.</source>
         <translation>Povolí rekurzívne prehľadávanie podpriečinkov pri prehľadávaní hier vo vybranom priečinku.
 Keď je zakázané, hry sa prehľadávajú iba vo vybranom priečinku.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="170"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="171"/>
         <source>Enables recording with overlays.
 This also affects screenshots.</source>
         <translation>Povolí nahrávanie s overlaymi.
 Toto ovplyvňuje aj snímky obrazovky.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="171"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="172"/>
         <source>When enabled, opening the home menu will also pause emulation.
 While most games pause themselves while the home menu is shown, some do not.
 In that case it can be helpful to pause the emulation whenever the home menu is open.</source>
@@ -1763,47 +1769,47 @@ Kým sa väčšina hier pozastaví sama, keď je zobrazená domovská ponuka, ni
 V tom prípade môže byť užitočné pozastaviť emuláciu vždy, keď je domovská ponuka otvorená.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="172"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="173"/>
         <source>Play music during boot sequence if available.</source>
         <translation>Prehráva hudbu počas spúšťacej sekvencie, ak je k dispozícii.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="174"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="175"/>
         <source>Enables or disables the performance overlay.</source>
         <translation>Povolí alebo zakáže overlay výkonu.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="175"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="176"/>
         <source>Enables or disables the framerate graph.</source>
         <translation>Povolí alebo zakáže graf snímkovej frekvencie.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="176"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="177"/>
         <source>Enables or disables the frametime graph.</source>
         <translation>Povolí alebo zakáže graf časov snímok.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="177"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="178"/>
         <source>Sets the amount of datapoints used in the framerate graph.</source>
         <translation>Nastaví počet dátových bodov použitých v grafe snímkovej frekvencie.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="178"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="179"/>
         <source>Sets the amount of datapoints used in the frametime graph.</source>
         <translation>Nastaví počet dátových bodov použitých v grafe časov snímok.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="179"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="180"/>
         <source>Sets the on-screen position (quadrant) of the performance overlay.</source>
         <translation>Nastaví pozíciu na obrazovke (kvadrant) overlay výkonu.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="180"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="181"/>
         <source>Controls the amount of information displayed on the performance overlay.</source>
         <translation>Ovláda množstvo informácií zobrazených na overlay výkonu.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="181"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="182"/>
         <source>Sets the time interval in which the performance overlay is being updated (measured in milliseconds).
 Setting this to 16 milliseconds will refresh the performance overlay at roughly 60Hz.
 The performance overlay refresh rate does not affect the frame graph statistics and can only be as fast as the current game allows.</source>
@@ -1812,70 +1818,70 @@ Nastavenie na 16 milisekúnd obnoví overlay výkonu zhruba pri 60 Hz.
 Frekvencia obnovovania overlay výkonu neovplyvňuje štatistiky grafu snímok a môže byť len taká rýchla, akú umožňuje aktuálna hra.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="182"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="183"/>
         <source>Sets the font size of the performance overlay (measured in pixels).</source>
         <translation>Nastaví veľkosť písma overlay výkonu (meranú v pixeloch).</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="183"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="184"/>
         <source>Sets the opacity of the performance overlay (measured in %).</source>
         <translation>Nastaví nepriehľadnosť overlay výkonu (meranú v %).</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="184"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="185"/>
         <source>Sets the horizontal distance to the screen border relative to the screen quadrant (measured in %).</source>
         <translation>Nastaví vodorovnú vzdialenosť od okraja obrazovky vzhľadom na kvadrant obrazovky (merané v %).</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="185"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="186"/>
         <source>Sets the vertical distance to the screen border relative to the screen quadrant (measured in %).</source>
         <translation>Nastaví zvislú vzdialenosť od okraja obrazovky vzhľadom na kvadrant obrazovky (merané v %).</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="186"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="187"/>
         <source>Centers the performance overlay horizontally and overrides the horizontal margin.</source>
         <translation>Vycentruje overlay výkonu vodorovne a prepíše vodorovný okraj.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="187"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="188"/>
         <source>Centers the performance overlay vertically and overrides the vertical margin.</source>
         <translation>Vycentruje overlay výkonu zvisle a prepíše zvislý okraj.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="188"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="189"/>
         <source>Position overlay relative to the full window surface, enabling placement outside game&apos;s render area.</source>
         <translation>Umiestni overlay vzhľadom na celý povrch okna, čím umožní umiestnenie mimo oblasti renderu hry.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="190"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="191"/>
         <source>Shows a background image during the native shader loading dialog/loading screen.
 By default the used image will be &lt;gamedir&gt;/PS3_GAME/PIC1.PNG.</source>
         <translation>Zobrazuje obrázok na pozadí počas natívneho dialógu načítavania shaderov/načítavacej obrazovky.
 Predvolene bude použitý obrázok &lt;gamedir&gt;/PS3_GAME/PIC1.PNG.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="191"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="192"/>
         <source>Changes the background image darkening effect strength of the native shader loading dialog.
 This may be used to improve readability and/or aesthetics.</source>
         <translation>Zmení silu efektu stmavenia obrázka pozadia natívneho dialógu načítavania shaderov.
 Toto sa môže použiť na zlepšenie čitateľnosti a/alebo estetiky.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="192"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="193"/>
         <source>Changes the background image blur effect strength of the native shader loading dialog.
 This may be used to improve readability and/or aesthetics.</source>
         <translation>Zmení silu efektu rozmazania obrázka pozadia natívneho dialógu načítavania shaderov.
 Toto sa môže použiť na zlepšenie čitateľnosti a/alebo estetiky.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="196"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="197"/>
         <source>Vulkan is the fastest renderer. OpenGL is the most accurate renderer.
 If unsure, use Vulkan. Should you have any compatibility issues, fall back to OpenGL.</source>
         <translation>Vulkan je najrýchlejší renderer. OpenGL je najpresnejší renderer.
 Ak si nie si istý, použi Vulkan. Ak by si mal akékoľvek problémy s kompatibilitou, vráť sa k OpenGL.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="197"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="198"/>
         <source>This setting will be ignored if the Resolution Scale is set to anything other than 100%!
 Leave this on 1280x720. Every PS3 game is compatible with this resolution.
 Only use 1920x1080 if the game supports it.
@@ -1886,19 +1892,19 @@ Použi 1920x1080 iba vtedy, ak to hra podporuje.
 Zriedkavo kvôli chybám emulácie niektoré hry renderujú iba pri nízkych rozlíšeniach ako 480p.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="198"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="199"/>
         <source>On multi GPU systems select which GPU to use in RPCS3 when using Vulkan.
 This is not needed when using OpenGL.</source>
         <translation>Na systémoch s viacerými GPU vyber, ktoré GPU sa má použiť v RPCS3 pri použití Vulkan.
 Toto nie je potrebné pri použití OpenGL.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="199"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="200"/>
         <source>Leave this on 16:9 unless you have a 4:3 monitor.</source>
         <translation>Nechaj toto na 16:9, pokiaľ nemáš monitor 4:3.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="200"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="201"/>
         <source>Off is the fastest option.
 Using the frame limiter will add extra overhead and slow down the game. However, some games will crash if the framerate is too high.
 PS3 native should only be used if Auto is not working correctly as it can introduce frame-pacing issues.
@@ -1911,7 +1917,7 @@ Infinite pridá kladnú spätnú väzbu, ktorá pridá ďalší signál vblank n
 Skúsení používatelia s potrebou iných obmedzení snímok by mali použiť nastavenie &quot;Second Frame Limit&quot; v konfiguračnom súbore.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="201"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="202"/>
         <source>Emulate PS3 multisampling layout.
 Can fix some otherwise difficult to solve graphics glitches.
 Low to moderate performance hit depending on your GPU hardware.</source>
@@ -1920,7 +1926,7 @@ Môže opraviť niektoré inak ťažko riešiteľné grafické chyby.
 Nízky až mierny pokles výkonu v závislosti od tvojho GPU hardvéru.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="202"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="203"/>
         <source>Higher values increase sharpness of textures on sloped surfaces at the cost of GPU resources.
 Modern GPUs can handle this setting just fine, even at 16x.
 Keep this on Automatic if you want to use the original setting used by a real PS3.</source>
@@ -1929,7 +1935,7 @@ Moderné GPU zvládajú toto nastavenie bez problémov, dokonca aj pri 16x.
 Ponechaj toto na Automaticky, ak chceš použiť pôvodné nastavenie používané reálnym PS3.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="203"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="204"/>
         <source>Scales the game&apos;s resolution by the given percentage.
 The base resolution is always 1280x720.
 Set this value to 100% if you want to use the normal Resolution options.
@@ -1940,7 +1946,7 @@ Nastav túto hodnotu na 100 %, ak chceš použiť bežné možnosti rozlíšenia
 Hodnoty pod 100 % zvyčajne výkon nezlepšia.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="204"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="205"/>
         <source>Only framebuffers greater than this size will be upscaled.
 Increasing this value might fix problems with missing graphics when upscaling, especially when Write Color Buffers is enabled.
 If unsure, don&apos;t change this option.</source>
@@ -1949,7 +1955,7 @@ Zvýšenie tejto hodnoty môže opraviť problémy s chýbajúcou grafikou pri u
 Ak si nie si istý, túto možnosť nemeň.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="205"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="206"/>
         <source>Enable this option if you get missing graphics or broken lighting ingame.
 Might degrade performance and introduce stuttering in some cases.
 Required for Demon&apos;s Souls.</source>
@@ -1958,7 +1964,7 @@ Môže zhoršiť výkon a v niektorých prípadoch spôsobiť trhanie.
 Vyžadované pre Demon&apos;s Souls.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="206"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="207"/>
         <source>Enables vertical synchronization to eliminate tearing.
 Adaptive Mode - Prefers keeping up performance. It may skip frames or even tear to avoid reducing the game&apos;s framerate.
 Full Mode - No tearing allowed even if performance is reduced. This mode will by default limit your framerate to the display&apos;s refresh rate unless overriden in the driver control panel.</source>
@@ -1967,7 +1973,7 @@ Adaptívny režim – uprednostňuje zachovanie výkonu. Môže preskakovať fra
 Plný režim – žiadne trhanie nie je povolené, ani keď sa zníži výkon. Tento režim štandardne obmedzí snímkovú frekvenciu na obnovovaciu frekvenciu displeja, pokiaľ to neprepíšeš v ovládacom paneli ovládača.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="207"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="208"/>
         <source>Enforces strict compliance to the API specification.
 Might result in degraded performance in some games.
 Can resolve rare cases of missing graphics and flickering.
@@ -1978,12 +1984,12 @@ Môže vyriešiť zriedkavé prípady chýbajúcej grafiky a blikania.
 Ak si nie si istý, túto možnosť nepoužívaj.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="208"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="209"/>
         <source>Overrides the aspect ratio and stretches the image to the full display area.</source>
         <translation>Prepíše pomer strán a roztiahne obraz na celú oblasť zobrazenia.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="209"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="210"/>
         <source>Offloads some RSX operations to a secondary thread.
 Improves performance for high-core processors.
 May cause slowdown in weaker CPUs due to the extra worker thread load.</source>
@@ -1992,7 +1998,7 @@ Zlepšuje výkon pri procesoroch s vysokým počtom jadier.
 Môže spôsobiť spomalenie pri slabších CPU kvôli záťaži z ďalšieho pracovného vlákna.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="211"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="212"/>
         <source>Disables asynchronous shader compilation.
 Fixes missing graphics while shaders are compiling but introduces severe stuttering or lag.
 Use this if you do not want to deal with graphics pop-in, or for testing before filing any bug reports.</source>
@@ -2001,39 +2007,39 @@ Opraví chýbajúcu grafiku počas kompilácie shaderov, ale zavedie výrazné t
 Použi toto, ak sa nechceš zaoberať dobiehaním grafiky, alebo na testovanie pred nahlásením akýchkoľvek chýb.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="212"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="213"/>
         <source>If a shader is not found in the cache, nothing will be rendered for this shader until it has compiled.
 You may experience graphics pop-in.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="213"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="214"/>
         <source>This is the recommended option.
 Hybrid rendering mode.
 If a shader is not found in the cache, the interpreter will be used to render approximated graphics for this shader until it has compiled.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="214"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="215"/>
         <source>All rendering is handled by the interpreter with no attempt to compile native shaders.
 This mode is very slow and experimental.</source>
         <translation>Všetko renderovanie spracúva interpreter bez akéhokoľvek pokusu o kompiláciu natívnych shaderov.
 Tento režim je veľmi pomalý a experimentálny.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="215"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="216"/>
         <source>Number of threads to use for the shader compiler backend.
 Only has an impact when shader mode is set to one of the asynchronous modes.</source>
         <translation>Počet vlákien, ktoré sa použijú pre backend kompilátora shaderov.
 Má vplyv iba vtedy, keď je režim shaderov nastavený na jeden z asynchrónnych režimov.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="216"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="217"/>
         <source>Controls the precision level of generated shaders. Low precision generates much faster code depending on the hardware, but can sometimes generate minor visual glitches or flicker.</source>
         <translation>Ovláda úroveň presnosti generovaných shaderov. Nízka presnosť generuje oveľa rýchlejší kód v závislosti od hardvéru, ale niekedy môže generovať menšie vizuálne chyby alebo blikanie.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="218"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="219"/>
         <source>Stream textures to GPU in parallel with 3D rendering using asynchronous compute.
 Can improve performance on more powerful GPUs that have spare headroom.
 Only works with Vulkan renderer and greatly benefits from having MTRSX enabled if you have a capable CPU.</source>
@@ -2042,7 +2048,7 @@ Môže zlepšiť výkon na výkonnejších GPU, ktoré majú voľnú rezervu.
 Funguje iba s Vulkan rendererom a výrazne ťaží z povoleného MTRSX, ak máš schopný CPU.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="219"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="220"/>
         <source>Controls which fullscreen mode RPCS3 requests from drivers when using Vulkan renderer.
 Automatic will let the driver choose an appropriate mode, while the other options will hint the drivers on whether they should use exclusive or borderless fullscreen.
 Using Prefer borderless fullscreen option can help if you have issues with streaming RPCS3 gameplay or if your system incorrectly enables HDR mode when using fullscreen.</source>
@@ -2051,7 +2057,7 @@ Automaticky necháva ovládač zvoliť vhodný režim, zatiaľ čo ostatné mož
 Použitie možnosti Uprednostniť bezrámovú celú obrazovku môže pomôcť, ak máš problémy so streamovaním RPCS3 hrania alebo ak tvoj systém nesprávne zapína HDR režim pri použití celej obrazovky.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="221"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="222"/>
         <source>Final image filtering. Nearest applies no filtering, Bilinear smooths the image, and FidelityFX Super Resolution enhances upscaled images.
 If the game is rendering at an internal resolution lower than your window resolution, FidelityFX will handle the upscale.
 FidelityFX can cause visual artifacts.
@@ -2062,12 +2068,12 @@ FidelityFX môže spôsobiť vizuálne artefakty.
 FidelityFX zatiaľ nefunguje so stereo 3D výstupom.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="222"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="223"/>
         <source>Control the sharpening strength applied by FidelityFX Super Resolution. Higher values will give sharper output but may introduce artifacts.</source>
         <translation>Ovláda silu doostrenia aplikovaného FidelityFX Super Resolution. Vyššie hodnoty poskytnú ostrejší výstup, ale môžu zaviesť artefakty.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="224"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="225"/>
         <source>Changes Texture sampling accuracy. (Small changes have a big effect.)
 Avoid using values outside the range of -12 to +12 if you&apos;re unsure.
 -3 to +3 is plenty for most usecases</source>
@@ -2076,7 +2082,7 @@ Vyhni sa použitiu hodnôt mimo rozsahu -12 až +12, ak si nie si istý.
 -3 až +3 stačí pre väčšinu prípadov použitia</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="226"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="227"/>
         <source>Disable upscaling on the RSX image scaling and rotation engine (NV3089) outputs.
 This may fix some crashes and visual bugs in some games (e.g GT5, DJH2) that happen only when upscaling is being used.
 However, some games will appear as if they&apos;re running at 100% resolution regardless of the upscaling ratio used if this option is enabled.</source>
@@ -2085,7 +2091,7 @@ Môže to opraviť niektoré pády a grafické chyby v niektorých hrách (napr.
 Niektoré hry však pri zapnutej voľbe budú vyzerať, akoby bežali v 100 % rozlíšení bez ohľadu na použitý pomer zväčšenia.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="230"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="231"/>
         <source>Sets the maximum amount of blocks that the log can display.
 This usually equals the number of lines.
 Set 0 in order to remove the limit.</source>
@@ -2094,7 +2100,7 @@ Toto sa zvyčajne rovná počtu riadkov.
 Nastav 0, ak chceš odstrániť limit.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="231"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="232"/>
         <source>Sets the maximum amount of blocks that the TTY can display.
 This usually equals the number of lines.
 Set 0 in order to remove the limit.</source>
@@ -2103,44 +2109,44 @@ Toto sa zvyčajne rovná počtu riadkov.
 Nastav 0, ak chceš odstrániť limit.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="232"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="233"/>
         <source>Changes the overall look of RPCS3.
 Choose a stylesheet and click Apply to change between styles.</source>
         <translation>Mení celkový vzhľad RPCS3.
 Vyber štýl a kliknutím na Použiť zmeň štýly.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="233"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="234"/>
         <source>Shows the initial welcome screen upon starting RPCS3.</source>
         <translation>Zobrazí úvodnú uvítaciu obrazovku pri spustení RPCS3.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="234"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="235"/>
         <source>Shows a confirmation dialog when the game window is being closed and when a game was booted while another game is running.</source>
         <translation>Zobrazí potvrdzovacie dialógové okno pri zatváraní okna hry a keď bola hra spustená, zatiaľ čo bežala iná hra.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="235"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="236"/>
         <source>Shows a dialog when packages and firmware were installed successfully.</source>
         <translation>Zobrazí dialógové okno, keď boli balíčky a firmware úspešne nainštalované.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="236"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="237"/>
         <source>Shows a dialog when obsolete settings were found.</source>
         <translation>Zobrazí dialóg, keď sa nájdu zastarané nastavenia.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="237"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="238"/>
         <source>Shows a dialog in the game pad configuration when the same button was assigned twice.</source>
         <translation>Zobrazí dialóg v konfigurácii gamepadu, keď je rovnaké tlačidlo priradené dvakrát.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="238"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="239"/>
         <source>Shows a dialog when RPCS3 is ready to restart after an update.</source>
         <translation>Zobrazí dialóg, keď je RPCS3 pripravený na reštart po aktualizácii.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="239"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="240"/>
         <source>Checks if an update is available on startup and asks if you want to update.
 If &quot;Automatic&quot; is selected, the update will run automatically without user confirmation.
 If &quot;Background&quot; is selected, the check is done silently in the background and a new download option is shown in the top right corner of the menu if a new version was found.</source>
@@ -2149,46 +2155,46 @@ Ak je vybrané &quot;Automaticky&quot;, aktualizácia prebehne automaticky bez p
 Ak je vybrané &quot;Na pozadí&quot;, kontrola sa vykoná ticho na pozadí a nová možnosť stiahnutia sa zobrazí v pravom hornom rohu menu, ak sa nájde nová verzia.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="240"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="241"/>
         <source>Enables use of Discord Rich Presence to show what game you are playing on Discord.
 Requires a restart of RPCS3 to completely close the connection.</source>
         <translation>Povolí použitie Discord Rich Presence na zobrazenie toho, akú hru hráš, na Discorde.
 Vyžaduje reštart RPCS3 na úplné uzavretie spojenia.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="241"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="242"/>
         <source>Tell your friends what you are doing.</source>
         <translation>Povedz svojim priateľom, čo robíš.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="242"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="243"/>
         <source>Prioritize custom user interface colors over properties set in stylesheet.</source>
         <translation>Uprednostni vlastné farby používateľského rozhrania pred vlastnosťami nastavenými v štýle.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="243"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="244"/>
         <source>This is the ID used for hardware statistics.
 It should only be reset if you change your hardware configuration or if you copied RPCS3 to another PC.</source>
         <translation>Toto je ID používané pre štatistiky hardvéru.
 Malo by sa resetovať iba vtedy, ak zmeníš konfiguráciu hardvéru alebo ak si skopíroval RPCS3 do iného PC.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="244"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="245"/>
         <source>Use the game pad that is configured for player 1 to navigate in the GUI.</source>
         <translation>Použi gamepad nakonfigurovaný pre hráča 1 na navigáciu v GUI.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="245"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="246"/>
         <source>Keep control over pad navigation if RPCS3 is not the active window.</source>
         <translation>Ponechaj kontrolu nad navigáciou padom, aj keď RPCS3 nie je aktívne okno.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="246"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="247"/>
         <source>Set the audio volume of the user interface. This does not affect the ingame audio.</source>
         <translation>Nastaví hlasitosť zvuku používateľského rozhrania. Neovplyvňuje zvuk v hre.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="250"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="251"/>
         <source>Single-threaded: All pad handlers run on the same thread sequentially.
 Multi-threaded: Each pad handler has its own thread.
 Only use multi-threaded if you can spare the extra threads.</source>
@@ -2197,26 +2203,26 @@ Viacvláknové: Každý handler padu má vlastné vlákno.
 Viacvláknové použi iba vtedy, ak máš voľné ďalšie vlákna.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="251"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="252"/>
         <source>Shows all configured pads as always connected ingame even if they are physically disconnected.</source>
         <translation>Zobrazí všetky nakonfigurované pady ako vždy pripojené v hre, aj keď sú fyzicky odpojené.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="252"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="253"/>
         <source>Some games support native keyboard input.
 Basic will work in these cases.</source>
         <translation>Niektoré hry podporujú natívny vstup z klávesnice.
 V týchto prípadoch bude fungovať Basic.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="253"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="254"/>
         <source>Some games support native mouse input.
 Basic or Raw will work in these cases.</source>
         <translation>Niektoré hry podporujú natívny vstup z myši.
 V týchto prípadoch bude fungovať Basic alebo Raw.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="254"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="255"/>
         <source>Currently only used for cellMusic emulation.
 Select Qt to use the default output device of your operating system.
 This may not be able to play all audio formats.</source>
@@ -2225,27 +2231,27 @@ Vyber Qt na použitie predvoleného výstupného zariadenia tvojho operačného 
 Toto nemusí byť schopné prehrať všetky audio formáty.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="255"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="256"/>
         <source>Select Qt Camera to use the default camera device of your operating system.</source>
         <translation>Vyber Qt Camera na použitie predvoleného kamerového zariadenia tvojho operačného systému.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="256"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="257"/>
         <source>Depending on the game, you may need to select a specific camera type.</source>
         <translation>V závislosti od hry možno budeš musieť vybrať konkrétny typ kamery.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="257"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="258"/>
         <source>Flips the camera image either horizontally, vertically, or on both axes.</source>
         <translation>Preklopí obraz kamery buď horizontálne, vertikálne, alebo na oboch osiach.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="258"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="259"/>
         <source>Select the camera that you want to use during gameplay.</source>
         <translation>Vyber kameru, ktorú chceš používať počas hrania.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="259"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="260"/>
         <source>PlayStation Move support.
 Fake: Experimental! This maps Move controls to DS3 controller mappings.
 Mouse: Emulate PSMove with Mouse handler.
@@ -2256,7 +2262,7 @@ Mouse: Emuluje PSMove pomocou Mouse handlera.
 Raw Mouse: Emuluje PSMove pomocou Raw Mouse handlera.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="260"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="261"/>
         <source>Buzz! support.
 Select 1 or 2 controllers if the game requires Buzz! controllers and you don&apos;t have real controllers.
 Select Null if the game has support for DualShock or if you have real Buzz! controllers.</source>
@@ -2265,7 +2271,7 @@ Vyber 1 alebo 2 ovládače, ak hra vyžaduje Buzz! ovládače a nemáš skutočn
 Vyber Null, ak má hra podporu pre DualShock alebo ak máš skutočné Buzz! ovládače.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="261"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="262"/>
         <source>DJ Hero Turntable controller support.
 Select 1 or 2 controllers if the game requires DJ Hero Turntable controllers and you don&apos;t have real turntable controllers.
 Select Null if the game has support for DualShock or if you have real turntable controllers.
@@ -2276,7 +2282,7 @@ Vyber Null, ak má hra podporu pre DualShock alebo ak máš skutočné turntable
 Skutočný turntable ovládač možno používať súčasne s emulovaným turntable ovládačom.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="262"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="263"/>
         <source>Guitar Hero Live (GHL) Guitar controller support.
 Select 1 or 2 controllers if the game requires GHL Guitar controllers and you don&apos;t have real guitar controllers.
 Select Null if the game has support for DualShock or if you have real guitar controllers.
@@ -2287,7 +2293,7 @@ Vyber Null, ak má hra podporu pre DualShock alebo ak máš skutočné guitar ov
 Skutočný guitar ovládač možno používať súčasne s emulovaným guitar ovládačom.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="263"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="264"/>
         <source>USIO support.
 Fighting Games: Emulate USIO for fighting games.
 Shooter Games: Emulate USIO for shooter games.
@@ -2295,41 +2301,41 @@ Note that rhythm games (such as Taiko no Tatsujin series) are always supported n
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="264"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="265"/>
         <source>Allows pad and keyboard input while the game window is unfocused.</source>
         <translation>Umožňuje vstup z padu a klávesnice, aj keď okno hry nie je zamerané.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="265"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="266"/>
         <source>Shows the raw position of the PS Move input.
 This can be very helpful during calibration screens.</source>
         <translation>Zobrazuje surovú pozíciu vstupu PS Move.
 Toto môže byť veľmi užitočné počas kalibračných obrazoviek.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="266"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="267"/>
         <source>Select up to 3 emulated MIDI devices and their types.</source>
         <translation>Vyber až 3 emulované MIDI zariadenia a ich typy.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="267"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="268"/>
         <source>Enables mouse-based gyro emulation at game startup. It can also be toggled at any time with the associated hotkey.
 Hold the right mouse button to activate gyro input: moving the mouse maps to the X and Z motion axes, and the scroll wheel maps to the Y axis. Release the button to reset the motion values.</source>
         <translation>Povolí emuláciu gyroskopu pomocou myši pri spustení hry. Dá sa tiež kedykoľvek prepnúť príslušnou klávesovou skratkou.
 Podržaním pravého tlačidla myši aktivuješ vstup gyroskopu: pohyb myši sa mapuje na pohybové osi X a Z a koliesko myši na os Y. Uvoľnením tlačidla sa hodnoty pohybu vynulujú.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="269"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="270"/>
         <source>Locks the native overlay input to the first player.</source>
         <translation>Uzamkne vstup natívneho overlay na prvého hráča.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="273"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="274"/>
         <source>If set to Connected, RPCS3 will allow programs to use your internet connection.</source>
         <translation>Ak je nastavené na Connected, RPCS3 umožní programom používať tvoje internetové pripojenie.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="274"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="275"/>
         <source>If set to RPCN, RPCS3 will use the RPCN server as PSN connection if the game is supported.
 If set to Simulated, RPCS3 will try to fake the PSN connection, but any actual attempt at using the PSN functionality may result in errors or crashes.
 Simulated is only available in custom configurations.</source>
@@ -2338,57 +2344,64 @@ Ak je nastavené na Simulated, RPCS3 sa pokúsi simulovať PSN pripojenie, no ak
 Simulated je dostupné iba vo vlastných konfiguráciách.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="275"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="276"/>
         <source>DNS used to resolve hostnames by applications.</source>
         <translation>DNS používané aplikáciami na rozlíšenie názvov hostiteľov.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="276"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="277"/>
         <source>DNS Swap List.
 Only available in custom configurations.</source>
         <translation>DNS Swap List.
 Dostupné iba vo vlastných konfiguráciách.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="277"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="278"/>
         <source>Interface IP Address to bind to.
 Only available in custom configurations.</source>
         <translation>IP adresa rozhrania, na ktorú sa naviazať.
 Dostupné iba vo vlastných konfiguráciách.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="278"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="279"/>
         <source>Enable UPNP.
 This will automatically forward ports bound on 0.0.0.0 if your router has UPNP enabled.</source>
         <translation>Povoliť UPNP.
 Toto automaticky presmeruje porty naviazané na 0.0.0.0, ak má tvoj router povolené UPNP.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="279"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="280"/>
         <source>Derive the MAC address from the PSID.</source>
         <translation>Odvodiť MAC adresu z PSID.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="280"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="281"/>
         <source>Changes the RPCN country.</source>
         <translation>Zmení krajinu RPCN.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="281"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="282"/>
         <source>Enable connection to the Clans server.
 Only affects games supporting the Clans feature.</source>
         <translation>Povoliť pripojenie k Clans serveru.
 Ovplyvňuje iba hry podporujúce funkciu Clans.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="285"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="283"/>
+        <source>Enable in-game voice chat with other players over RPCN.
+Your microphone is taken from the Audio tab. Without a microphone you can still hear other players.
+Only affects games supporting voice chat. Players can be muted in the home menu.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="287"/>
         <source>The console region defines the license area of the PS3.
 Depending on the license area, some games may not work.</source>
         <translation>Región konzoly definuje licenčnú oblasť PS3.
 V závislosti od licenčnej oblasti nemusia niektoré hry fungovať.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="286"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="288"/>
         <source>Some games may fail to boot if the system language is not available in the game itself.
 Other games will switch language automatically to what is selected here.
 It is recommended leaving this on a language supported by the game.</source>
@@ -2397,24 +2410,24 @@ Iné hry automaticky prepnú jazyk na ten, ktorý je tu vybraný.
 Odporúča sa ponechať toto na jazyku, ktorý hra podporuje.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="287"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="289"/>
         <source>Select the PS3&apos;s date format.</source>
         <translation>Vyber formát dátumu PS3&apos;s.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="288"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="290"/>
         <source>Select the PS3&apos;s time format.</source>
         <translation>Vyber formát času PS3&apos;s.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="289"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="291"/>
         <source>Sets the used keyboard layout.
 Currently only US, Japanese and German layouts are fully supported at this moment.</source>
         <translation>Nastaví používané rozloženie klávesnice.
 Momentálne sú plne podporované iba US, japonské a nemecké rozloženia.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="290"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="292"/>
         <source>The button used for enter/accept/confirm in system dialogs.
 Change this to use the Circle button instead, which is the default configuration on Japanese systems and in many Japanese games.
 In these cases having the cross button assigned can often lead to confusion.</source>
@@ -2423,21 +2436,21 @@ Zmeň toto, ak chceš namiesto toho používať tlačidlo Circle, čo je predvol
 V týchto prípadoch môže priradené tlačidlo cross často viesť k zmätku.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="291"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="293"/>
         <source>Required for some Homebrew.
 If unsure, do not use this option.</source>
         <translation>Vyžadované pre niektorý Homebrew.
 Ak si nie si istý, túto možnosť nepoužívaj.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="292"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="294"/>
         <source>Required for some Homebrew or Game Mods.
 If unsure, do not use this option</source>
         <translation>Vyžadované pre niektorý Homebrew alebo Game Mods.
 Ak si nie si istý, túto možnosť nepoužívaj</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="293"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="295"/>
         <source>Automatically removes older files from disk cache on boot if it grows larger than the specified value.
 Games can use the cache folder to temporarily store data outside of system memory. It is not used for long-term storage.
 
@@ -2448,195 +2461,195 @@ Hry môžu používať priečinok cache na dočasné ukladanie dát mimo systém
 Toto nastavenie je dostupné iba v globálnej konfigurácii.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="294"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="296"/>
         <source>Sets the time to be used within the console. This will be applied as an offset that tracks wall clock time.
 Can be reset to current wall clock time by clicking &quot;Set to Now&quot;.</source>
         <translation>Nastaví čas, ktorý sa má používať v rámci konzoly. Toto sa použije ako posun, ktorý sleduje reálny čas.
 Možno vynulovať na aktuálny reálny čas kliknutím na &quot;Set to Now&quot;.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="295"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="297"/>
         <source>Set the Model Name for the emulated HDD.
 Checked by System 357 games.
 If unsure, leave this field empty.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="296"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="298"/>
         <source>Set the Serial Number for the emulated HDD.
 Checked by System 357 games.
 If unsure, leave this field empty.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="301"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="303"/>
         <source>This controller is disabled and will appear as disconnected to software. Choose another handler to enable it.</source>
         <translation>Tento ovládač je zakázaný a softvéru sa bude javiť ako odpojený. Vyber iný handler na jeho povolenie.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="302"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="304"/>
         <source>This port is currently assigned to a custom controller by the application and can&apos;t be changed.</source>
         <translation>Tento port je momentálne priradený vlastnému ovládaču aplikáciou a nemožno ho zmeniť.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="303"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="305"/>
         <source>While it is possible to use a keyboard as a pad in RPCS3, the use of an actual controller is strongly recommended.&lt;br&gt;To bind mouse movement to a button or joystick, click on the desired button to activate it, then click and hold while dragging the mouse to a direction.</source>
         <translation>Hoci je možné používať klávesnicu ako pad v RPCS3, dôrazne sa odporúča používanie skutočného ovládača.&lt;br&gt;Ak chceš naviazať pohyb myši na tlačidlo alebo joystick, klikni na požadované tlačidlo, aby si ho aktivoval, potom klikni a podrž, kým ťaháš myš do nejakého smeru.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="304"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="306"/>
         <source>In order to use the DualShock 3 handler, you need to install the official DualShock 3 driver first.&lt;br&gt;See the &lt;a %0 href=&quot;https://wiki.rpcs3.net/index.php?title=Help:Controller_Configuration&quot;&gt;RPCS3 Wiki&lt;/a&gt; for instructions.</source>
         <translation>Aby si mohol používať DualShock 3 handler, musíš najprv nainštalovať oficiálny DualShock 3 ovládač.&lt;br&gt;Pokyny nájdeš na &lt;a %0 href=&quot;https://wiki.rpcs3.net/index.php?title=Help:Controller_Configuration&quot;&gt;RPCS3 Wiki&lt;/a&gt;.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="305"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="307"/>
         <source>In order to use the DualShock 3 handler, you might need to add udev rules to let RPCS3 access the controller.&lt;br&gt;See the &lt;a %0 href=&quot;https://wiki.rpcs3.net/index.php?title=Help:Controller_Configuration&quot;&gt;RPCS3 Wiki&lt;/a&gt; for instructions.</source>
         <translation>Aby si mohol používať DualShock 3 handler, možno budeš musieť pridať udev pravidlá, aby RPCS3 mohlo pristupovať k ovládaču.&lt;br&gt;Pokyny nájdeš na &lt;a %0 href=&quot;https://wiki.rpcs3.net/index.php?title=Help:Controller_Configuration&quot;&gt;RPCS3 Wiki&lt;/a&gt;.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="306"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="308"/>
         <source>The DualShock 3 handler is recommended for official DualShock 3 controllers.</source>
         <translation>DualShock 3 handler sa odporúča pre oficiálne ovládače DualShock 3.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="307"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="309"/>
         <source>If you have any issues with the DualShock 4 handler, it might be caused by third-party tools such as DS4Windows. It&apos;s recommended that you disable them while using this handler.</source>
         <translation>Ak máš akékoľvek problémy s DualShock 4 handlerom, môžu byť spôsobené nástrojmi tretích strán ako DS4Windows. Odporúča sa, aby si ich počas používania tohto handlera zakázal.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="308"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="310"/>
         <source>In order to use the DualShock 4 handler, you might need to add udev rules to let RPCS3 access the controller.&lt;br&gt;See the &lt;a %0 href=&quot;https://wiki.rpcs3.net/index.php?title=Help:Controller_Configuration&quot;&gt;RPCS3 Wiki&lt;/a&gt; for instructions.</source>
         <translation>Aby si mohol používať DualShock 4 handler, možno budeš musieť pridať udev pravidlá, aby RPCS3 mohlo pristupovať k ovládaču.&lt;br&gt;Pokyny nájdeš na &lt;a %0 href=&quot;https://wiki.rpcs3.net/index.php?title=Help:Controller_Configuration&quot;&gt;RPCS3 Wiki&lt;/a&gt;.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="309"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="311"/>
         <source>The DualShock 4 handler is recommended for official DualShock 4 controllers.</source>
         <translation>DualShock 4 handler sa odporúča pre oficiálne ovládače DualShock 4.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="310"/>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="311"/>
         <location filename="rpcs3/rpcs3qt/tooltips.h" line="312"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="313"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="314"/>
         <source>The DualSense handler is recommended for official DualSense controllers.</source>
         <translation>DualSense handler sa odporúča pre oficiálne ovládače DualSense.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="313"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="315"/>
         <source>The Skateboard handler is recommended for official RIDE skateboard controllers.</source>
         <translation>Skateboard handler sa odporúča pre oficiálne RIDE skateboard ovládače.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="314"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="316"/>
         <source>The PS Move handler is recommended for official PS Move controllers.</source>
         <translation>PS Move handler sa odporúča pre oficiálne PS Move ovládače.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="315"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="317"/>
         <source>The OpenXR handler uses VR controllers (for example Meta Quest, Valve Index, HTC Vive or Windows Mixed Reality controllers) through an OpenXR runtime like SteamVR or the Meta Quest Link app.&lt;br&gt;You can use both controllers as one gamepad, or each controller on its own.&lt;br&gt;The controllers only send input while the headset is in use and RPCS3 has the focus in VR (close the dashboard of your runtime). RPCS3 shows up as a VR application while this handler is selected.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="316"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="318"/>
         <source>The XInput handler will work with Xbox controllers and many third-party PC-compatible controllers. Pressure sensitive buttons from SCP are supported when SCP&apos;s XInput1_3.dll is placed in the main RPCS3 directory. For more details, see the &lt;a %0 href=&quot;https://wiki.rpcs3.net/index.php?title=Help:Controller_Configuration&quot;&gt;RPCS3 Wiki&lt;/a&gt;.</source>
         <translation>XInput handler bude fungovať s Xbox ovládačmi a mnohými PC-kompatibilnými ovládačmi tretích strán. Tlakovo citlivé tlačidlá zo SCP sú podporované, keď je SCP&apos;s XInput1_3.dll umiestnený v hlavnom adresári RPCS3. Viac podrobností nájdeš na &lt;a %0 href=&quot;https://wiki.rpcs3.net/index.php?title=Help:Controller_Configuration&quot;&gt;RPCS3 Wiki&lt;/a&gt;.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="317"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="319"/>
         <source>The evdev handler should work with any controller that has Linux support.&lt;br&gt;If your joystick is not being centered properly, read the &lt;a %0 href=&quot;https://wiki.rpcs3.net/index.php?title=Help:Controller_Configuration&quot;&gt;RPCS3 Wiki&lt;/a&gt; for instructions.</source>
         <translation>Evdev handler by mal fungovať s akýmkoľvek ovládačom, ktorý má podporu pre Linux.&lt;br&gt;Ak sa tvoj joystick správne necentruje, prečítaj si pokyny na &lt;a %0 href=&quot;https://wiki.rpcs3.net/index.php?title=Help:Controller_Configuration&quot;&gt;RPCS3 Wiki&lt;/a&gt;.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="318"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="320"/>
         <source>The MMJoystick handler should work with almost any controller recognized by Windows. However, it is recommended that you use the more specific handlers if you have a controller that supports them.</source>
         <translation>Ovládač MMJoystick by mal fungovať takmer s každým kontrolérom rozpoznaným systémom Windows. Odporúča sa však použiť špecifickejšie ovládače, ak máš kontrolér, ktorý ich podporuje.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="319"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="321"/>
         <source>The SDL handler supports a variety of controllers across different platforms.</source>
         <translation>Ovládač SDL podporuje rôzne kontroléry naprieč rôznymi platformami.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="321"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="323"/>
         <source>Resets the sensor orientation when pressed.&lt;br&gt;Toggle the checkbox to enable or disable the orientation feature.&lt;br&gt;Currently only used for PS Move interactions.</source>
         <translation>Po stlačení obnoví orientáciu senzora.&lt;br&gt;Prepni zaškrtávacie políčko na povolenie alebo zakázanie funkcie orientácie.&lt;br&gt;Momentálne sa používa iba pre interakcie PS Move.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="322"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="324"/>
         <source>Assigns the infrared sensors and tilt values of the Tony Hawk RIDE skateboard.&lt;br&gt;Analog inputs like triggers or sticks are recommended, since the skateboard reports gradual values.&lt;br&gt;Only used if the device class is set to Skateboard.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="323"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="325"/>
         <source>Applies the stick multipliers while this special button is pressed.&lt;br&gt;Enable &quot;Toggle&quot; if you want to toggle the analog limiter on button press instead.&lt;br&gt;If no button has been assigned, the stick multipliers are always applied.</source>
         <translation>Aplikuje násobiče páčok, kým je toto špeciálne tlačidlo stlačené.&lt;br&gt;Povoľ &quot;Toggle&quot;, ak chceš namiesto toho prepínať analógový limiter pri stlačení tlačidla.&lt;br&gt;Ak nebolo priradené žiadne tlačidlo, násobiče páčok sa aplikujú vždy.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="324"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="326"/>
         <source>Controls the intensity of pressure sensitive buttons while this special button is pressed.&lt;br&gt;Enable &quot;Toggle&quot; if you want to toggle the intensity on button press instead.&lt;br&gt;Use the percentage to change how hard you want to press a button.</source>
         <translation>Riadi intenzitu tlakovo citlivých tlačidiel počas stlačenia tohto špeciálneho tlačidla.&lt;br&gt;Povoľ &quot;Prepnúť&quot;, ak chceš namiesto toho prepínať intenzitu pri stlačení tlačidla.&lt;br&gt;Pomocou percent zmeň, ako silno chceš stlačiť tlačidlo.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="325"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="327"/>
         <source>Controls the deadzone of pressure sensitive buttons. It determines how far the button has to be pressed until it is recognized by the game. The resulting range will be projected onto the full button sensitivity range.</source>
         <translation>Riadi mŕtvu zónu tlakovo citlivých tlačidiel. Určuje, ako ďaleko musí byť tlačidlo stlačené, kým ho hra rozpozná. Výsledný rozsah sa premietne na celý rozsah citlivosti tlačidla.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="326"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="328"/>
         <source>The actual DualShock 3&apos;s stick range is not circular but formed like a rounded square (or squircle) which represents the maximum range of the emulated sticks. You can use the squircle values to modify the stick input if your sticks can&apos;t reach the corners of that range. A value of 0 does not apply any so called squircling. A value of 4000 is usually recommended.</source>
         <translation>Skutočný rozsah páčky DualShock 3 nie je kruhový, ale má tvar zaobleného štvorca (alebo squircle), ktorý predstavuje maximálny rozsah emulovaných páčok. Hodnoty squircle môžeš použiť na úpravu vstupu páčky, ak tvoje páčky nedokážu dosiahnuť rohy tohto rozsahu. Hodnota 0 neaplikuje žiadne takzvané squircling. Zvyčajne sa odporúča hodnota 4000.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="327"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="329"/>
         <source>The stick multipliers can be used to change the sensitivity of your stick movements.&lt;br&gt;The default setting is 1 and represents normal input.</source>
         <translation>Multiplikátory sticku sa dajú použiť na zmenu citlivosti pohybov sticku.&lt;br&gt;Predvolené nastavenie je 1 a predstavuje normálny vstup.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="328"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="330"/>
         <source>A stick&apos;s deadzone determines how far the stick has to be moved until it is fully recognized by the game. The resulting range will be projected onto the full input range in order to give you a smooth experience. Movement inside the deadzone is simulated using the anti-deadzone slider (default is 13%), so don&apos;t worry if there is still movement shown in the emulated stick preview.</source>
         <translation>Mŕtva zóna sticku určuje, ako ďaleko sa musí stick posunúť, kým ho hra úplne rozpozná. Výsledný rozsah sa premietne na celý rozsah vstupu, aby ti poskytol plynulý zážitok. Pohyb vnútri mŕtvej zóny sa simuluje pomocou posuvníka anti-deadzone (predvolene je 13 %), takže sa neboj, ak sa v náhľade emulovaného sticku stále zobrazuje pohyb.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="329"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="331"/>
         <source>The PS3 activates two motors (large and small) to handle controller vibrations.&lt;br&gt;You can enable, disable or even switch these signals for the currently selected pad here.&lt;br&gt;The game sends values from 0-255 to activate the motors.&lt;br&gt;Any value smaller or equal the threshold will be set to 0. This is 63 by default for pad handlers other than DualShock3 in order to emulate the DualShock3&apos;s behavior.</source>
         <translation>PS3 aktivuje dva motory (veľký a malý) na spracovanie vibrácií ovládača.&lt;br&gt;Tu môžeš tieto signály pre aktuálne vybraný pad povoliť, zakázať alebo dokonca prehodiť.&lt;br&gt;Hra posiela hodnoty od 0-255 na aktiváciu motorov.&lt;br&gt;Akákoľvek hodnota menšia alebo rovná prahu bude nastavená na 0. Toto je predvolene 63 pre iné pad handlery než DualShock3, aby sa emulovalo správanie DualShock3&apos;s.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="330"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="332"/>
         <source>Use this to configure the gamepad motion controls.</source>
         <translation>Použi toto na konfiguráciu pohybového ovládania gamepadu.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="331"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="333"/>
         <source>The emulated stick values (red dots) in the stick preview represent the actual stick positions as they will be visible to the game. The actual DualShock 3&apos;s stick range is not circular but formed like a rounded square (or squircle) which represents the maximum range of the emulated sticks. The blue regular dots represent the raw stick values (including stick multipliers) before they are converted for ingame usage.</source>
         <translation>Hodnoty emulovaného sticku (červené bodky) v náhľade sticku predstavujú skutočné polohy sticku tak, ako budú viditeľné pre hru. Skutočný rozsah sticku DualShock 3 nie je kruhový, ale má tvar zaobleného štvorca (alebo squircle), ktorý predstavuje maximálny rozsah emulovaných stickov. Modré pravidelné bodky predstavujú surové hodnoty sticku (vrátane multiplikátorov sticku) pred ich konverziou na použitie v hre.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="332"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="334"/>
         <source>A trigger&apos;s deadzone determines how far the trigger has to be moved until it is recognized by the game. The resulting range will be projected onto the full input range in order to give you a smooth experience.</source>
         <translation>Mŕtva zóna triggera určuje, ako ďaleko sa musí trigger posunúť, kým ho hra rozpozná. Výsledný rozsah sa premietne na celý rozsah vstupu, aby ti poskytol plynulý zážitok.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="333"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="335"/>
         <source>With keyboards, you are inevitably restricted to 8 stick directions (4 straight + 4 diagonal). Furthermore, the stick will jump to the maximum value of the chosen direction immediately when a key is pressed. The stick interpolation can be used to work-around both of these issues by smoothening out these directional changes. The lower the value, the longer you have to press or release a key until the maximum amplitude is reached.</source>
         <translation>Pri klávesniciach si nevyhnutne obmedzený na 8 smerov sticku (4 priame + 4 diagonálne). Navyše stick okamžite skočí na maximálnu hodnotu zvoleného smeru pri stlačení klávesu. Interpoláciu sticku možno použiť na obídenie oboch týchto problémov vyhladením týchto smerových zmien. Čím nižšia hodnota, tým dlhšie musíš držať alebo uvoľniť kláves, kým sa dosiahne maximálna amplitúda.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="334"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="336"/>
         <source>The mouse deadzones represent the games&apos; own deadzones on the x and y axes. Games usually enforce their own deadzones to filter out small unwanted stick movements. In consequence, mouse input feels unintuitive since it relies on immediate responsiveness. You can change these values temporarily during gameplay in order to find out the optimal values for your game (Alt+T and Alt+Y for x, Alt+U and Alt+I for y).</source>
         <translation>Mŕtve zóny myši predstavujú vlastné mŕtve zóny hier na osiach x a y. Hry zvyčajne presadzujú vlastné mŕtve zóny na odfiltrovanie malých nechcených pohybov sticku. V dôsledku toho pôsobí vstup myši neintuitívne, keďže sa spolieha na okamžitú odozvu. Tieto hodnoty môžeš počas hrania dočasne meniť, aby si zistil optimálne hodnoty pre svoju hru (Alt+T a Alt+Y pre x, Alt+U a Alt+I pre y).</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="335"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="337"/>
         <source>The mouse acceleration can be used to amplify your mouse movements on the x and y axes. Increase these values if your mouse movements feel too slow while playing a game. You can change these values temporarily during gameplay in order to find out the optimal values (Alt+G and Alt+H for x, Alt+J and Alt+K for y). Keep in mind that modern mice usually provide different modes and settings that can be used to change mouse movement speeds as well.</source>
         <translation>Zrýchlenie myši možno použiť na zosilnenie pohybov myši na osiach x a y. Zvýš tieto hodnoty, ak sa ti pohyby myši zdajú počas hrania príliš pomalé. Tieto hodnoty môžeš počas hrania dočasne meniť, aby si zistil optimálne hodnoty (Alt+G a Alt+H pre x, Alt+J a Alt+K pre y). Maj na pamäti, že moderné myši zvyčajne ponúkajú rôzne režimy a nastavenia, ktoré možno tiež použiť na zmenu rýchlosti pohybu myši.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="336"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="338"/>
         <source>The mouse movement mode determines how the mouse movement is translated to pad input.&lt;br&gt;Use the relative mode for traditional mouse movement.&lt;br&gt;Use the absolute mode to use the mouse&apos;s distance to the center of the screen as input value.</source>
         <translation>Režim pohybu myši určuje, ako sa pohyb myši preloží na vstup padu.&lt;br&gt;Použi relatívny režim pre tradičný pohyb myši.&lt;br&gt;Použi absolútny režim na použitie vzdialenosti myši od stredu obrazovky ako vstupnej hodnoty.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/tooltips.h" line="337"/>
+        <location filename="rpcs3/rpcs3qt/tooltips.h" line="339"/>
         <source>Left-click: remap this button.&lt;br&gt;Shift + Left-click: add an additional button mapping.&lt;br&gt;Ctrl + Left-click: Create a combo by adding a button to the last mapping.&lt;br&gt;Alt + Left-click: differentiate between trigger press and release (only XInput for now).&lt;br&gt;Right-click: clear this button mapping.</source>
         <translation>Ľavé tlačidlo myši: premapovať toto tlačidlo.&lt;br&gt;Shift + ľavé tlačidlo myši: pridať ďalšie priradenie tlačidla.&lt;br&gt;Ctrl + ľavé tlačidlo myši: vytvoriť kombináciu pridaním tlačidla k poslednému priradeniu.&lt;br&gt;Alt + ľavé tlačidlo myši: rozlišovať medzi stlačením a uvoľnením triggeru (zatiaľ len XInput).&lt;br&gt;Pravé tlačidlo myši: zrušiť priradenie tohto tlačidla.</translation>
     </message>
@@ -7625,33 +7638,33 @@ Poznámky:
 <context>
     <name>gs_frame</name>
     <message>
-        <location filename="rpcs3/rpcs3qt/gs_frame.cpp" line="497"/>
+        <location filename="rpcs3/rpcs3qt/gs_frame.cpp" line="502"/>
         <source>Recording saved: %0</source>
         <translation>Nahrávka uložená: %0</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/gs_frame.cpp" line="572"/>
-        <location filename="rpcs3/rpcs3qt/gs_frame.cpp" line="585"/>
+        <location filename="rpcs3/rpcs3qt/gs_frame.cpp" line="577"/>
+        <location filename="rpcs3/rpcs3qt/gs_frame.cpp" line="590"/>
         <source>Recording not possible</source>
         <translation>Nahrávanie nie je možné</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/gs_frame.cpp" line="598"/>
+        <location filename="rpcs3/rpcs3qt/gs_frame.cpp" line="603"/>
         <source>Recording started</source>
         <translation>Nahrávanie spustené</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/gs_frame.cpp" line="1119"/>
+        <location filename="rpcs3/rpcs3qt/gs_frame.cpp" line="1124"/>
         <source>Screenshot saved: %0</source>
         <translation>Snímka obrazovky uložená: %0</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/gs_frame.cpp" line="1218"/>
+        <location filename="rpcs3/rpcs3qt/gs_frame.cpp" line="1223"/>
         <source>Exit Game?</source>
         <translation>Ukončiť hru?</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/gs_frame.cpp" line="1219"/>
+        <location filename="rpcs3/rpcs3qt/gs_frame.cpp" line="1224"/>
         <source>Do you really want to exit the game?&lt;br&gt;&lt;br&gt;Any unsaved progress will be lost!&lt;br&gt;</source>
         <translation>Naozaj chceš ukončiť hru?&lt;br&gt;&lt;br&gt;Akýkoľvek neuložený postup bude stratený!&lt;br&gt;</translation>
     </message>
@@ -8524,13 +8537,13 @@ Súbor bol príliš malý.</translation>
     </message>
     <message>
         <location filename="rpcs3/rpcs3qt/localized_emu.cpp" line="13"/>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="385"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="392"/>
         <source>Select</source>
         <translation>Select</translation>
     </message>
     <message>
         <location filename="rpcs3/rpcs3qt/localized_emu.cpp" line="14"/>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="383"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="390"/>
         <source>Start</source>
         <translation>Start</translation>
     </message>
@@ -10095,824 +10108,865 @@ Predmet:</translation>
     </message>
     <message>
         <location filename="rpcs3/rpcs3qt/localized_emu.h" line="237"/>
+        <source>Voice Chat</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="238"/>
+        <source>Enable Voice Chat</source>
+        <comment>Voice Chat</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="239"/>
+        <source>Microphone Volume</source>
+        <comment>Voice Chat</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="240"/>
+        <source>Mute %0</source>
+        <comment>Voice Chat</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="241"/>
+        <source>No other players in the voice chat</source>
+        <comment>Voice Chat</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="242"/>
         <source>Restart Game</source>
         <translation>Reštartovať hru</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="238"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="243"/>
         <source>Settings</source>
         <translation>Nastavenia</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="239"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="244"/>
         <source>Save custom configuration?</source>
         <translation>Uložiť vlastnú konfiguráciu?</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="240"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="245"/>
         <source>Save</source>
         <translation>Uložiť</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="241"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="246"/>
         <source>Discard the current settings&apos; changes?</source>
         <translation>Zahodiť zmeny aktuálnych nastavení?</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="242"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="247"/>
         <source>Discard</source>
         <translation>Zahodiť</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="243"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="248"/>
         <source>To default</source>
         <translation>Na predvolené</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="244"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="249"/>
         <source>Audio</source>
         <translation>Audio</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="245"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="250"/>
         <source>Master Volume</source>
         <comment>Audio</comment>
         <translation>Hlavná hlasitosť</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="246"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="251"/>
         <source>Audio Backend</source>
         <comment>Audio</comment>
         <translation>Audio backend</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="247"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="252"/>
         <source>Enable Buffering</source>
         <comment>Audio</comment>
         <translation>Povoliť buffering</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="248"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="253"/>
         <source>Desired Audio Buffer Duration</source>
         <comment>Audio</comment>
         <translation>Požadovaná dĺžka audio bufferu</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="249"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="254"/>
         <source>Enable Time Stretching</source>
         <comment>Audio</comment>
         <translation>Povoliť časové naťahovanie</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="250"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="255"/>
         <source>Time Stretching Threshold</source>
         <comment>Audio</comment>
         <translation>Prah časového naťahovania</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="251"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="256"/>
         <source>Video</source>
         <translation>Video</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="252"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="257"/>
         <source>VSync</source>
         <comment>Video</comment>
         <translation>VSync</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="253"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="258"/>
         <source>Frame Limit</source>
         <comment>Video</comment>
         <translation>Limit snímok</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="254"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="259"/>
         <source>Anisotropic Filter Override</source>
         <comment>Video</comment>
         <translation>Prepísanie anisotropic filtra</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="255"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="260"/>
         <source>Output Scaling</source>
         <comment>Video</comment>
         <translation>Škálovanie výstupu</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="256"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="261"/>
         <source>FidelityFX CAS Sharpening Intensity</source>
         <comment>Video</comment>
         <translation>Intenzita ostrenia FidelityFX CAS</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="257"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="262"/>
         <source>Graphics Renderer</source>
         <comment>Video</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="258"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="263"/>
         <source>Resolution Scale</source>
         <comment>Video</comment>
         <translation>Mierka rozlíšenia</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="259"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="264"/>
         <source>Resolution Scale Threshold</source>
         <comment>Video</comment>
         <translation>Prah škálovania rozlíšenia</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="260"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="265"/>
         <source>Stretch To Display Area</source>
         <comment>Video</comment>
         <translation>Roztiahnuť na oblasť displeja</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="261"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="266"/>
         <source>Stereo Mode</source>
         <comment>Video</comment>
         <translation>Stereo režim</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="262"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="267"/>
         <source>OpenXR Render Mode</source>
         <comment>Video</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="263"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="268"/>
         <source>Input</source>
         <translation>Vstup</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="264"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="269"/>
         <source>Background Input Enabled</source>
         <comment>Input</comment>
         <translation>Vstup na pozadí povolený</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="265"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="270"/>
         <source>Keep Pads Connected</source>
         <comment>Input</comment>
         <translation>Ponechať gamepady pripojené</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="266"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="271"/>
         <source>Show PS Move Cursor</source>
         <comment>Input</comment>
         <translation>Zobraziť kurzor PS Move</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="267"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="272"/>
         <source>Camera Flip</source>
         <comment>Input</comment>
         <translation>Preklopenie kamery</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="268"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="273"/>
         <source>Pad Handler Mode</source>
         <comment>Input</comment>
         <translation>Režim ovládača padu</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="269"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="274"/>
         <source>Pad Handler Sleep</source>
         <comment>Input</comment>
         <translation>Uspávanie ovládača padu</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="270"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="275"/>
         <source>Fake PS Move Rotation Cone (Horizontal)</source>
         <comment>Input</comment>
         <translation>Falošný rotačný kužeľ PS Move (horizontálny)</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="271"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="276"/>
         <source>Fake PS Move Rotation Cone (Vertical)</source>
         <comment>Input</comment>
         <translation>Falošný rotačný kužeľ PS Move (vertikálny)</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="272"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="277"/>
         <source>Advanced</source>
         <translation>Pokročilé</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="273"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="278"/>
         <source>Preferred SPU Threads</source>
         <comment>Advanced</comment>
         <translation>Preferované SPU vlákna</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="274"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="279"/>
         <source>Max Power Saving CPU-Preemptions</source>
         <comment>Advanced</comment>
         <translation>Max. CPU preempcií pri šetrení energie</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="275"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="280"/>
         <source>Accurate RSX reservation access</source>
         <comment>Advanced</comment>
         <translation>Presný prístup k RSX rezervácii</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="276"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="281"/>
         <source>Sleep Timers Accuracy</source>
         <comment>Advanced</comment>
         <translation>Presnosť časovačov uspávania</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="277"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="282"/>
         <source>Handle RSX Memory Tiling</source>
         <comment>Advanced</comment>
         <translation>Spracovať RSX Memory Tiling</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="278"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="283"/>
         <source>Max SPURS Threads</source>
         <comment>Advanced</comment>
         <translation>Max. SPURS vlákien</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="279"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="284"/>
         <source>PPU Event Wake-Up Delay</source>
         <comment>Advanced</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="280"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="285"/>
         <source>Driver Wake-Up Delay</source>
         <comment>Advanced</comment>
         <translation>Oneskorenie prebudenia ovládača</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="281"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="286"/>
         <source>VBlank Frequency</source>
         <comment>Advanced</comment>
         <translation>Frekvencia VBlank</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="282"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="287"/>
         <source>VBlank NTSC Fixup</source>
         <comment>Advanced</comment>
         <translation>Oprava VBlank NTSC</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="283"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="288"/>
         <source>Overlays</source>
         <translation>Overlaye</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="284"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="289"/>
         <source>Show Trophy Popups</source>
         <comment>Overlays</comment>
         <translation>Zobrazovať vyskakovacie okná trofejí</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="285"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="290"/>
         <source>Show RPCN Popups</source>
         <comment>Overlays</comment>
         <translation>Zobrazovať vyskakovacie okná RPCN</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="286"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="291"/>
         <source>Show Shader Compilation Hint</source>
         <comment>Overlays</comment>
         <translation>Zobrazovať tip o kompilácii shaderov</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="287"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="292"/>
         <source>Show PPU Compilation Hint</source>
         <comment>Overlays</comment>
         <translation>Zobrazovať tip o kompilácii PPU</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="288"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="293"/>
         <source>Show Autosave/Autoload Hint</source>
         <comment>Overlays</comment>
         <translation>Zobrazovať tip o automatickom ukladaní/načítaní</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="289"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="294"/>
         <source>Show Pressure Intensity Toggle Hint</source>
         <comment>Overlays</comment>
         <translation>Zobrazovať tip o prepínaní intenzity tlaku</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="290"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="295"/>
         <source>Show Analog Limiter Toggle Hint</source>
         <comment>Overlays</comment>
         <translation>Zobrazovať tip o prepínaní analógového obmedzovača</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="291"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="296"/>
         <source>Show Mouse And Keyboard Toggle Hint</source>
         <comment>Overlays</comment>
         <translation>Zobrazovať tip o prepínaní myši a klávesnice</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="292"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="297"/>
         <source>Show Fatal Error Hints</source>
         <comment>Overlays</comment>
         <translation>Zobraziť tipy pri fatálnych chybách</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="293"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="298"/>
         <source>Record With Overlays</source>
         <comment>Overlays</comment>
         <translation>Nahrávať s overlaymi</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="294"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="299"/>
         <source>Play music during boot sequence.</source>
         <comment>Overlays</comment>
         <translation>Prehráva hudbu počas spúšťacej sekvencie.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="295"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="300"/>
         <source>Performance Overlay</source>
         <translation>Výkonnostný overlay</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="296"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="301"/>
         <source>Enable Performance Overlay</source>
         <comment>Performance Overlay</comment>
         <translation>Povoliť výkonnostný overlay</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="297"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="302"/>
         <source>Enable Framerate Graph</source>
         <comment>Performance Overlay</comment>
         <translation>Povoliť graf snímkovej frekvencie</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="298"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="303"/>
         <source>Enable Frametime Graph</source>
         <comment>Performance Overlay</comment>
         <translation>Povoliť graf časov snímok</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="299"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="304"/>
         <source>Detail level</source>
         <comment>Performance Overlay</comment>
         <translation>Úroveň detailov</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="300"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="305"/>
         <source>Framerate Graph Detail Level</source>
         <comment>Performance Overlay</comment>
         <translation>Úroveň detailov grafu snímkovej frekvencie</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="301"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="306"/>
         <source>Frametime Graph Detail Level</source>
         <comment>Performance Overlay</comment>
         <translation>Úroveň detailov grafu časov snímok</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="302"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="307"/>
         <source>Framerate Datapoints</source>
         <comment>Performance Overlay</comment>
         <translation>Dátové body snímkovej frekvencie</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="303"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="308"/>
         <source>Frametime Datapoints</source>
         <comment>Performance Overlay</comment>
         <translation>Dátové body časov snímok</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="304"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="309"/>
         <source>Metrics Update Interval</source>
         <comment>Performance Overlay</comment>
         <translation>Interval aktualizácie metrík</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="305"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="310"/>
         <source>Position</source>
         <comment>Performance Overlay</comment>
         <translation>Pozícia</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="306"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="311"/>
         <source>Center Horizontally</source>
         <comment>Performance Overlay</comment>
         <translation>Vycentrovať horizontálne</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="307"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="312"/>
         <source>Center Vertically</source>
         <comment>Performance Overlay</comment>
         <translation>Vycentrovať vertikálne</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="308"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="313"/>
         <source>Horizontal Margin</source>
         <comment>Performance Overlay</comment>
         <translation>Horizontálny okraj</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="309"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="314"/>
         <source>Vertical Margin</source>
         <comment>Performance Overlay</comment>
         <translation>Vertikálny okraj</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="310"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="315"/>
         <source>Font Size</source>
         <comment>Performance Overlay</comment>
         <translation>Veľkosť písma</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="311"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="316"/>
         <source>Opacity</source>
         <comment>Performance Overlay</comment>
         <translation>Nepriehľadnosť</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="312"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="317"/>
         <source>Use Window Space</source>
         <comment>Performance Overlay</comment>
         <translation>Použiť priestor okna</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="313"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="318"/>
         <source>Debug</source>
         <translation>Debug</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="314"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="319"/>
         <source>Debug Overlay</source>
         <comment>Debug</comment>
         <translation>Debug overlay</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="315"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="320"/>
         <source>Input Debug Overlay</source>
         <comment>Debug</comment>
         <translation>Debug overlay vstupu</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="316"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="321"/>
         <source>Mouse Debug Overlay</source>
         <comment>Debug</comment>
         <translation>Mouse Debug Overlay</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="317"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="322"/>
         <source>Disable Video Output</source>
         <comment>Debug</comment>
         <translation>Zakázať video výstup</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="318"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="323"/>
         <source>Texture LOD Bias Addend</source>
         <comment>Debug</comment>
         <translation>Prídavok skreslenia textúr LOD</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="319"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="324"/>
         <source>Open Big Picture Mode On Boot</source>
         <comment>System</comment>
         <translation>Pri spustení otvoriť režim Big Picture</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="320"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="325"/>
         <source>Take Screenshot</source>
         <translation>Urobiť snímku obrazovky</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="321"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="326"/>
         <source>SaveState</source>
         <translation>Savestate</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="322"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="327"/>
         <source>Save Emulation State</source>
         <translation>Uložiť stav emulácie</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="323"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="328"/>
         <source>Save Emulation State And Exit</source>
         <translation>Uložiť stav emulácie a ukončiť</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="324"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="329"/>
         <source>Reload Last Emulation State</source>
         <translation>Znovu načítať posledný stav emulácie</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="325"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="330"/>
         <source>Reload Second-To-Last Emulation State</source>
         <translation>Znovu načítať predposledný stav emulácie</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="326"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="331"/>
         <source>Reload Third-To-Last Emulation State</source>
         <translation>Znovu načítať tretí stav emulácie od konca</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="327"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="332"/>
         <source>Reload Fourth-To-Last Emulation State</source>
         <translation>Znovu načítať štvrtý stav emulácie od konca</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="328"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="333"/>
         <source>Toggle Fullscreen</source>
         <translation>Prepnúť celú obrazovku</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="329"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="334"/>
         <source>Start/Stop Recording</source>
         <translation>Spustiť/Zastaviť nahrávanie</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="330"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="335"/>
         <source>Trophies</source>
         <translation>Trofeje</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="331"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="336"/>
         <source>Trophy Progress: %0</source>
         <translation>Postup trofejí: %0</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="332"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="337"/>
         <source>Locked trophy: %0</source>
         <translation>Uzamknutá trofej: %0</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="333"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="338"/>
         <source>Hidden trophy</source>
         <translation>Skrytá trofej</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="334"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="339"/>
         <source>This trophy is hidden</source>
         <translation>Táto trofej je skrytá</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="335"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="340"/>
         <source>Show hidden trophies</source>
         <translation>Zobraziť skryté trofeje</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="336"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="341"/>
         <source>Hide hidden trophies</source>
         <translation>Skryť skryté trofeje</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="337"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="342"/>
         <source>Platinum relevant</source>
         <translation>Relevantné pre platinu</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="338"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="343"/>
         <source>Bronze</source>
         <comment>Trophy type</comment>
         <translation>Bronzová</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="339"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="344"/>
         <source>Silver</source>
         <comment>Trophy type</comment>
         <translation>Strieborná</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="340"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="345"/>
         <source>Gold</source>
         <comment>Trophy type</comment>
         <translation>Zlatá</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="341"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="346"/>
         <source>Platinum</source>
         <comment>Trophy type</comment>
         <translation>Platinová</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="342"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="347"/>
         <source>Sync trophies</source>
         <translation>Synchronizovať trofeje</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="343"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="348"/>
         <source>Syncing...</source>
         <translation>Synchronizácia...</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="344"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="349"/>
         <source>Synced!</source>
         <translation>Synchronizované!</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="345"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="350"/>
         <source>Sync failed</source>
         <translation>Synchronizácia zlyhala</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="346"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="351"/>
         <source>Sort: Game Default</source>
         <translation>Zoradiť: predvolené hrou</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="347"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="352"/>
         <source>Sort: Not Earned</source>
         <translation>Zoradiť: nezískané</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="348"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="353"/>
         <source>Sort: Earned Date</source>
         <translation>Zoradiť: dátum získania</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="349"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="354"/>
         <source>Sort: Grade</source>
         <translation>Zoradiť: stupeň</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="350"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="355"/>
         <source>Audio muted</source>
         <comment>Audio</comment>
         <translation>Zvuk stlmený</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="351"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="356"/>
         <source>Audio unmuted</source>
         <comment>Audio</comment>
         <translation>Zvuk obnovený</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="352"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="357"/>
         <source>Volume changed to %0</source>
         <comment>Audio</comment>
         <translation>Hlasitosť zmenená na %0</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="353"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="358"/>
+        <source>Voice chat microphone muted</source>
+        <comment>Audio</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="359"/>
+        <source>Voice chat microphone unmuted</source>
+        <comment>Audio</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="360"/>
         <source>Progress:</source>
         <translation>Postup:</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="354"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="361"/>
         <source>Progress: analyzing...</source>
         <translation>Postup: analyzuje sa...</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="355"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="362"/>
         <source>remaining</source>
         <translation>zostáva</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="356"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="363"/>
         <source>done</source>
         <translation>hotovo</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="357"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="364"/>
         <source>file</source>
         <translation>súbor</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="358"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="365"/>
         <source>module</source>
         <translation>modul</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="359"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="366"/>
         <source>of</source>
         <translation>z</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="360"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="367"/>
         <source>Please wait</source>
         <translation>Čakaj prosím</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="361"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="368"/>
         <source>Stopping. Please wait...</source>
         <translation>Zastavuje sa. Čakaj prosím...</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="362"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="369"/>
         <source>Creating savestate. Please wait...</source>
         <translation>Vytvára sa savestate. Čakaj prosím...</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="363"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="370"/>
         <source>Scanning PPU Executable...</source>
         <translation>Skenuje sa PPU spustiteľný súbor...</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="364"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="371"/>
         <source>Analyzing PPU Executable...</source>
         <translation>Analyzuje sa PPU spustiteľný súbor...</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="365"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="372"/>
         <source>Scanning PPU Modules...</source>
         <translation>Skenujú sa PPU moduly...</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="366"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="373"/>
         <source>Loading PPU Modules...</source>
         <translation>Načítavajú sa PPU moduly...</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="367"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="374"/>
         <source>Compiling PPU Modules...</source>
         <translation>Kompilujú sa PPU moduly...</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="368"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="375"/>
         <source>Linking PPU Modules...</source>
         <translation>Prepájajú sa PPU moduly...</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="369"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="376"/>
         <source>Applying PPU Code...</source>
         <translation>Aplikuje sa PPU kód...</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="370"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="377"/>
         <source>Building SPU Cache...</source>
         <translation>Vytvára sa SPU cache...</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="371"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="378"/>
         <source>Press and hold the START button to resume</source>
         <translation>Stlač a podrž tlačidlo START na pokračovanie</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="372"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="379"/>
         <source>Resuming...!</source>
         <translation>Pokračuje sa...!</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="373"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="380"/>
         <source>The PS3 application has likely crashed, you can close it.</source>
         <translation>PS3 aplikácia pravdepodobne spadla, môžeš ju zavrieť.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="374"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="381"/>
         <source>SaveState failed: Game saving is in progress, wait until finished.</source>
         <translation>SaveState zlyhal: Prebieha ukladanie hry, počkaj na dokončenie.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="375"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="382"/>
         <source>SaveState failed: VDEC-based video/cutscenes are in order, wait for them to end or enable libvdec.sprx.</source>
         <translation>SaveState zlyhal: VDEC video/cutscény práve prebiehajú, počkaj na ich skončenie alebo povoľ libvdec.sprx.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="376"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="383"/>
         <source>SaveState failed: Failed to lock SPU state, enabling SPU-Compatible mode may fix it.</source>
         <translation>SaveState zlyhal: Nepodarilo sa uzamknúť SPU stav, povolenie režimu SPU-Compatible to môže opraviť.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="377"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="384"/>
         <source>SaveState failed: Failed to lock SPU state, using SPU ASMJIT will fix it.</source>
         <translation>SaveState zlyhal: Nepodarilo sa uzamknúť SPU stav, použitie SPU ASMJIT to opraví.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="378"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="385"/>
         <source>Big Picture Mode</source>
         <translation>Režim Big Picture</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="379"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="386"/>
         <source>Games</source>
         <translation>Hry</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="380"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="387"/>
         <source>Exit Big Picture Mode</source>
         <translation>Ukončiť režim Big Picture</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="381"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="388"/>
         <source>No games found.
 Add games in the main RPCS3 window.</source>
         <translation>Nenašli sa žiadne hry.
 Pridaj hry v hlavnom okne RPCS3.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="382"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="389"/>
         <source>Loading games...</source>
         <translation>Načítavajú sa hry...</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="384"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="391"/>
         <source>Back</source>
         <translation>Späť</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="386"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="393"/>
         <source>Invalid</source>
         <translation>Neplatné</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="387"/>
+        <location filename="rpcs3/rpcs3qt/localized_emu.h" line="394"/>
         <source>Unknown</source>
         <translation>Neznáme</translation>
     </message>
@@ -17366,13 +17420,13 @@ Na potvrdenie napíš nižšie svoje používateľské meno a klikni na &quot;Á
         <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="718"/>
         <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="779"/>
         <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="879"/>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2753"/>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2796"/>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2871"/>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3046"/>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3089"/>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3667"/>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4901"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2798"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2841"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2916"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3091"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3134"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3712"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4946"/>
         <source>Reset</source>
         <translation>Obnoviť</translation>
     </message>
@@ -17388,8 +17442,8 @@ Na potvrdenie napíš nižšie svoje používateľské meno a klikni na &quot;Á
     </message>
     <message>
         <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="336"/>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2893"/>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4553"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2938"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4598"/>
         <source>GPU</source>
         <translation>GPU</translation>
     </message>
@@ -17455,7 +17509,7 @@ Na potvrdenie napíš nižšie svoje používateľské meno a klikni na &quot;Á
     </message>
     <message>
         <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="578"/>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4949"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4994"/>
         <source>Configure</source>
         <translation>Konfigurovať</translation>
     </message>
@@ -17531,7 +17585,7 @@ Na potvrdenie napíš nižšie svoje používateľské meno a klikni na &quot;Á
     </message>
     <message>
         <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="963"/>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1844"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1882"/>
         <source>Additional Settings</source>
         <translation>Ďalšie nastavenia</translation>
     </message>
@@ -17617,7 +17671,7 @@ Na potvrdenie napíš nižšie svoje používateľské meno a klikni na &quot;Á
     </message>
     <message>
         <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1247"/>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4276"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4321"/>
         <source>Volume</source>
         <translation>Hlasitosť</translation>
     </message>
@@ -17627,1185 +17681,1195 @@ Na potvrdenie napíš nižšie svoje používateľské meno a klikni na &quot;Á
         <translation>Hlavná: 0%</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1314"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1306"/>
+        <source>Voice Chat Microphone: 0%</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1352"/>
         <source>Buffering</source>
         <translation>Bufferovanie</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1320"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1358"/>
         <source>Enable Buffering</source>
         <translation>Povoliť buffering</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1342"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1380"/>
         <source>Audio Buffer Duration: 0ms</source>
         <translation>Trvanie audio bufferu: 0ms</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1365"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1403"/>
         <source>Enable Time Stretching</source>
         <translation>Povoliť časové naťahovanie</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1387"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1425"/>
         <source>Time Stretching Threshold: 0%</source>
         <translation>Prah časového naťahovania: 0%</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1433"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1471"/>
         <source>Microphone Settings</source>
         <translation>Nastavenia mikrofónu</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1441"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1479"/>
         <source>Microphone Type:</source>
         <translation>Typ mikrofónu:</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1479"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1517"/>
         <source>Mic1:</source>
         <translation>Mic1:</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1492"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1530"/>
         <source>Mic3:</source>
         <translation>Mic3:</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1533"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1571"/>
         <source>Mic2:</source>
         <translation>Mic2:</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1546"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1584"/>
         <source>Mic4:</source>
         <translation>Mic4:</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1605"/>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4959"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1643"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="5004"/>
         <source>I/O</source>
         <translation>I/O</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1643"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1681"/>
         <source>Guitar Hero Live Emulated Guitar</source>
         <translation>Emulovaná gitara Guitar Hero Live</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1655"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1693"/>
         <source>USIO Emulated Mode</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1667"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1705"/>
         <source>Move Handler</source>
         <translation>Move Handler</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1679"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1717"/>
         <source>DJ Hero Emulated Turntable</source>
         <translation>Emulovaný gramofón DJ Hero</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1691"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1729"/>
         <source>Mouse Handler</source>
         <translation>Mouse Handler</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1703"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1741"/>
         <source>Buzz! Emulated Controller</source>
         <translation>Emulovaný Buzz! ovládač</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1715"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1753"/>
         <source>Keyboard Handler</source>
         <translation>Keyboard Handler</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1727"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1765"/>
         <source>Pad Handler Mode</source>
         <translation>Režim ovládača padu</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1739"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1777"/>
         <source>Camera Input</source>
         <translation>Vstup kamery</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1751"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1789"/>
         <source>Camera Flip</source>
         <translation>Preklopenie kamery</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1763"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1801"/>
         <source>Camera</source>
         <translation>Kamera</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1775"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1813"/>
         <source>Camera Handler</source>
         <translation>Camera Handler</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1787"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1825"/>
         <source>Emulated MIDI Device 1</source>
         <translation>Emulované MIDI zariadenie 1</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1806"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1844"/>
         <source>Emulated MIDI Device 3</source>
         <translation>Emulované MIDI zariadenie 3</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1825"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1863"/>
         <source>Emulated MIDI Device 2</source>
         <translation>Emulované MIDI zariadenie 2</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1850"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1888"/>
         <source>Enable Background Input</source>
         <translation>Povoliť vstup na pozadí</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1857"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1895"/>
         <source>Enable Mouse-based Gyro</source>
         <translation>Povoliť gyroskop ovládaný myšou</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1864"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1902"/>
         <source>Keep Pads Connected</source>
         <translation>Ponechať gamepady pripojené</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1871"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1909"/>
         <source>Lock Overlay Input To Player One</source>
         <translation>Uzamknúť vstup overlayu na hráča jeden</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1878"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1916"/>
         <source>Show PS Move Cursor</source>
         <translation>Zobraziť kurzor PS Move</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1927"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1965"/>
         <source>System</source>
         <translation>Systém</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1967"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2005"/>
         <source>Console Language</source>
         <translation>Jazyk konzoly</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1979"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2017"/>
         <source>Console Region</source>
         <translation>Región konzoly</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="1991"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2029"/>
         <source>Enter Button Assignment</source>
         <translation>Priradenie tlačidla Enter</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2014"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2052"/>
         <source>Disk Cache</source>
         <translation>Disková cache</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2020"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2058"/>
         <source>Clear cache automatically</source>
         <translation>Automaticky vymazať cache</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2027"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2065"/>
         <source>Cache size: 3072 MB</source>
         <translation>Veľkosť cache: 3072 MB</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2070"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2108"/>
         <source>Keyboard Type</source>
         <translation>Typ klávesnice</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2082"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2120"/>
         <source>Date Format</source>
         <translation>Formát dátumu</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2094"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2132"/>
         <source>Time Format</source>
         <translation>Formát času</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2106"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2144"/>
         <source>Console Time</source>
         <translation>Čas konzoly</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2151"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2189"/>
         <source>Set to Now</source>
         <translation>Nastaviť na teraz</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2180"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2218"/>
         <source>Homebrew</source>
         <translation>Homebrew</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2186"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2224"/>
         <source>Enable /host_root/</source>
         <translation>Povoliť /host_root/</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2193"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2231"/>
         <source>Empty /dev_hdd0/tmp/</source>
         <translation>Vyprázdniť /dev_hdd0/tmp/</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2203"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2241"/>
         <source>HDD Model Name</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2222"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2260"/>
         <source>HDD Serial Number</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2279"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2317"/>
         <source>Network</source>
         <translation>Sieť</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2317"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2355"/>
         <source>Network Configuration</source>
         <translation>Konfigurácia siete</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2323"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2361"/>
         <source>Network Status</source>
         <translation>Stav siete</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2335"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2373"/>
         <source>DNS</source>
         <translation>DNS</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2354"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2392"/>
         <source>IP/Hosts switches</source>
         <translation>Prepínače IP/Hosts</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2373"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2411"/>
         <source>Bind address</source>
         <translation>Viazaná adresa</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2392"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2430"/>
         <source>Enable UPNP</source>
         <translation>Povoliť UPNP</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2399"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2437"/>
         <source>Derive ethernet address from PSID</source>
         <translation>Odvodiť ethernetovú adresu z PSID</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2425"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2463"/>
         <source>PSN Configuration</source>
         <translation>Konfigurácia PSN</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2431"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2469"/>
         <source>PSN Status</source>
         <translation>Stav PSN</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2443"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2481"/>
         <source>Country</source>
         <translation>Krajina</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2455"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2493"/>
         <source>Enable Clans</source>
         <translation>Povoliť Clans</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2504"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2500"/>
+        <source>Enable Voice Chat</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2549"/>
         <source>Advanced</source>
         <translation>Pokročilé</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2550"/>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4703"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2595"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4748"/>
         <source>Core</source>
         <translation>Core</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2556"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2601"/>
         <source>Accurate PPU Vector Estimates</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2563"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2608"/>
         <source>Accurate RSX Reservation Access</source>
         <translation>Presný prístup k RSX rezervácii</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2570"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2615"/>
         <source>Accurate SPU DMA</source>
         <translation>Presné SPU DMA</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2577"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2622"/>
         <source>Accurate SPU Reservations</source>
         <translation>Presné rezervácie SPU</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2584"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2629"/>
         <source>SPU MMIO Delay</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2591"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2636"/>
         <source>Debug Console Mode</source>
         <translation>Režim Debug Console</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2598"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2643"/>
         <source>Delay Each Odd MFC Command</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2605"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2650"/>
         <source>Disable SPU GETLLAR Spin Optimization</source>
         <translation>Zakázať optimalizáciu SPU GETLLAR spin</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2612"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2657"/>
         <source>Emulate HDD Read Speed</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2619"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2664"/>
         <source>Emulate BD-ROM Read Speed</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2626"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2671"/>
         <source>Enable SPU Loop Detection</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2633"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2678"/>
         <source>PPU Reservation Priority</source>
         <translation>Priorita rezervácií PPU</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2640"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2685"/>
         <source>PPU/SPU LLVM Precompilation</source>
         <translation>Predkompilácia PPU/SPU LLVM</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2647"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2692"/>
         <source>Silence All Logs</source>
         <translation>Stíšiť všetky logy</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2663"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2708"/>
         <source>Savestates</source>
         <translation>Savestaty</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2669"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2714"/>
         <source>Anti-Cheat Savestates Mode</source>
         <translation>Režim savestates proti podvádzaniu</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2676"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2721"/>
         <source>SPU Compatible Savestates Mode</source>
         <translation>Režim SPU kompatibilných savestate</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2692"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2737"/>
         <source>Sleep Timers Accuracy</source>
         <translation>Presnosť časovačov uspávania</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2710"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2755"/>
         <source>Maximum Number of SPURS Threads</source>
         <translation>Maximálny počet SPURS vlákien</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2728"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2773"/>
         <source>PPU Event Wake-Up Delay</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2743"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2788"/>
         <source>0 µs</source>
         <translation type="unfinished">1 µs {0 ?}</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2771"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2816"/>
         <source>Clocks Scale</source>
         <translation>Mierka taktov</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2786"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2831"/>
         <source>100%</source>
         <translation>100 %</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2828"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2873"/>
         <source>Firmware Libraries</source>
         <translation>Firmware knižnice</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2899"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2944"/>
         <source>Allow Host GPU Labels (Experimental)</source>
         <translation>Povoliť Host GPU Labels (experimentálne)</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2906"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2951"/>
         <source>Disable Blit Engine Upscaling</source>
         <translation>Vypnúť zväčšovanie v blit engine</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2913"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2958"/>
         <source>Disable MSL Fast Math</source>
         <translation>Zakázať MSL Fast Math</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2920"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2965"/>
         <source>Disable Vertex Cache</source>
         <translation>Zakázať vertex cache</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2927"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2972"/>
         <source>Emulate Special Depth Comparison</source>
         <translation>Emulovať špeciálne porovnávanie hĺbky</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2934"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2979"/>
         <source>Force Hardware MSAA Resolve</source>
         <translation>Vynútiť hardvérové MSAA Resolve</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2941"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2986"/>
         <source>Handle RSX Memory Tiling</source>
         <translation>Spracovať RSX Memory Tiling</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2948"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2993"/>
         <source>Read Depth Buffer</source>
         <translation>Čítať Depth Buffer</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2955"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3000"/>
         <source>Read Color Buffers</source>
         <translation>Čítať color buffery</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2962"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3007"/>
         <source>Use Re-BAR memory for GPU uploads</source>
         <translation>Použiť pamäť Re-BAR na GPU nahrávania</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2969"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3014"/>
         <source>Write Depth Buffer</source>
         <translation>Zapisovať Depth Buffer</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="2985"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3030"/>
         <source>RSX FIFO Accuracy</source>
         <translation>Presnosť RSX FIFO</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3003"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3048"/>
         <source>Exclusive Fullscreen Mode</source>
         <translation>Režim exkluzívneho celoobrazovkového zobrazenia</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3021"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3066"/>
         <source>Driver Wake-Up Delay</source>
         <translation>Oneskorenie prebudenia ovládača</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3036"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3081"/>
         <source>1 µs</source>
         <translation>1 µs</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3064"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3109"/>
         <source>VBlank Frequency</source>
         <translation>Frekvencia VBlank</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3079"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3124"/>
         <source>60 Hz</source>
         <translation>60 Hz</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3139"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3184"/>
         <source>Emulator</source>
         <translation>Emulátor</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3179"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3224"/>
         <source>Emulator Settings</source>
         <translation>Nastavenia emulátora</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3185"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3230"/>
         <source>Enable GameMode</source>
         <translation>Povoliť GameMode</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3192"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3237"/>
         <source>Exit RPCS3 when process finishes</source>
         <translation>Ukončiť RPCS3 po skončení procesu</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3199"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3244"/>
         <source>Pause emulation after loading savestates</source>
         <translation>Pozastaviť emuláciu po načítaní savestate</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3206"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3251"/>
         <source>Pause emulation during home menu</source>
         <translation>Pozastaviť emuláciu počas home menu</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3213"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3258"/>
         <source>Pause emulation on RPCS3 focus loss</source>
         <translation>Pozastaviť emuláciu pri strate zamerania RPCS3</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3220"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3265"/>
         <source>Prevent display sleep while running games</source>
         <translation>Zabrániť uspaniu displeja počas behu hier</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3227"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3272"/>
         <source>Start games in fullscreen mode</source>
         <translation>Spúšťať hry v režime celej obrazovky</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3234"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3279"/>
         <source>Open Big Picture Mode on boot</source>
         <translation>Pri spustení otvoriť režim Big Picture</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3241"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3286"/>
         <source>Use recursive scan</source>
         <translation>Použiť rekurzívne prehľadávanie</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3251"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3296"/>
         <source>Overlay Settings</source>
         <translation>Nastavenia overlay</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3257"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3302"/>
         <source>Play music during boot sequence</source>
         <translation>Prehrávať hudbu počas zavádzacej sekvencie</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3264"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3309"/>
         <source>Record and screenshot with overlays</source>
         <translation>Nahrávať a snímať obrazovku s overlaymi</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3271"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3316"/>
         <source>Show analog limiter toggle hint</source>
         <translation>Zobraziť tip o prepínaní analógového obmedzovača</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3278"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3323"/>
         <source>Show autosave/autoload hint</source>
         <translation>Zobraziť tip o automatickom ukladaní/načítaní</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3285"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3330"/>
         <source>Show capture hints</source>
         <translation>Zobraziť rady k záznamu</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3292"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3337"/>
         <source>Show fatal error hints</source>
         <translation>Zobraziť rady pri fatálnych chybách</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3299"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3344"/>
         <source>Show mouse and keyboard toggle hint</source>
         <translation>Zobraziť tip o prepínaní myši a klávesnice</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3306"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3351"/>
         <source>Show netplay popups</source>
         <translation>Zobraziť netplay vyskakovacie okná</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3313"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3358"/>
         <source>Show pressure intensity toggle hint</source>
         <translation>Zobraziť tip o prepínaní intenzity tlaku</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3320"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3365"/>
         <source>Show PPU compilation hint</source>
         <translation>Zobraziť tip o kompilácii PPU</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3327"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3372"/>
         <source>Show shader compilation hint</source>
         <translation>Zobraziť tip o kompilácii shaderov</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3334"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3379"/>
         <source>Show trophy popups</source>
         <translation>Zobraziť vyskakovacie okná trofejí</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3341"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3386"/>
         <source>Use Qt On-Screen-Keyboard</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3367"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3412"/>
         <source>Max LLVM Compile Threads</source>
         <translation>Max. počet LLVM kompilačných vlákien</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3379"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3424"/>
         <source>Max Shader Compile Threads</source>
         <translation>Max. počet shaderových kompilačných vlákien</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3395"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3440"/>
         <source>Viewport</source>
         <translation>Viewport</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3401"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3446"/>
         <source>Ignore doubleclicks for Fullscreen</source>
         <translation>Ignorovať dvojkliky pre celú obrazovku</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3408"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3453"/>
         <source>Ignore keyboard hotkeys</source>
         <translation>Ignorovať klávesové skratky</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3415"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3460"/>
         <source>Show mouse cursor in Fullscreen</source>
         <translation>Zobraziť kurzor myši na celej obrazovke</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3422"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3467"/>
         <source>Lock mouse cursor in Fullscreen</source>
         <translation>Uzamknúť kurzor myši na celej obrazovke</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3444"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3489"/>
         <source>Hide mouse cursor if idle</source>
         <translation>Skryť kurzor myši pri nečinnosti</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3460"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3505"/>
         <source>ms</source>
         <translation>ms</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3497"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3542"/>
         <source>Resize game window on boot</source>
         <translation>Zmeniť veľkosť okna hry pri spustení</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3504"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3549"/>
         <source>Resize manually</source>
         <translation>Zmeniť veľkosť ručne</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3513"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3558"/>
         <source>Width</source>
         <translation>Šírka</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3544"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3589"/>
         <source>Height</source>
         <translation>Výška</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3586"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3631"/>
         <source>Shader Loading Screen</source>
         <translation>Načítavacia obrazovka shaderov</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3592"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3637"/>
         <source>Allow custom background</source>
         <translation>Povoliť vlastné pozadie</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3599"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3644"/>
         <source>Background darkening:</source>
         <translation>Stmavenie pozadia:</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3613"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3658"/>
         <source>Background blur:</source>
         <translation>Rozmazanie pozadia:</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3646"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3691"/>
         <source>Game Window Title</source>
         <translation>Názov okna hry</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3664"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3709"/>
         <source>Reset the game window title to default</source>
         <translation>Obnoviť názov okna hry na predvolený</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3674"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3719"/>
         <source>Edit the game window title</source>
         <translation>Upraviť názov okna hry</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3677"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3722"/>
         <source>Edit</source>
         <translation>Upraviť</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3693"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3738"/>
         <source>Performance Overlay</source>
         <translation>Výkonnostný overlay</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3699"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3744"/>
         <source>Enable performance overlay</source>
         <translation>Povoliť výkonnostný prekryv</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3706"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3751"/>
         <source>Show framerate graph</source>
         <translation>Zobraziť graf snímkovej frekvencie</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3713"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3758"/>
         <source>Show frametime graph</source>
         <translation>Zobraziť graf času snímkov</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3735"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3780"/>
         <source>Detail Level:</source>
         <translation>Úroveň detailov:</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3763"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3808"/>
         <source>Position:</source>
         <translation>Poloha:</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3776"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3821"/>
         <source>Horizontal Margin:</source>
         <translation>Horizontálny okraj:</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3785"/>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3813"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3830"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3858"/>
         <source>Centered</source>
         <translation>Na stred</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3804"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3849"/>
         <source>Vertical Margin:</source>
         <translation>Vertikálny okraj:</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3832"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3877"/>
         <source>Use Window Space</source>
         <translation>Použiť priestor okna</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3854"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3899"/>
         <source>Update Interval:</source>
         <translation>Interval aktualizácie:</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3892"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3937"/>
         <source>Font Size: </source>
         <translation>Veľkosť písma: </translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3924"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3969"/>
         <source>Opacity:</source>
         <translation>Nepriehľadnosť:</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3953"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3998"/>
         <source>Framerate datapoints:</source>
         <translation>Údajové body snímkovej frekvencie:</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="3982"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4027"/>
         <source>Frametime datapoints:</source>
         <translation>Údajové body času snímky:</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4043"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4088"/>
         <source>GUI</source>
         <translation>GUI</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4083"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4128"/>
         <source>UI Stylesheets</source>
         <translation>Štýly UI</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4092"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4137"/>
         <source>Apply</source>
         <translation>Použiť</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4102"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4147"/>
         <source>UI Colors</source>
         <translation>Farby UI</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4120"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4165"/>
         <source>Use custom UI Colors</source>
         <translation>Použiť vlastné farby UI</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4127"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4172"/>
         <source>Gamelist icons</source>
         <translation>Ikony zoznamu hier</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4134"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4179"/>
         <source>Save manager icons</source>
         <translation>Ikony správcu uložení</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4141"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4186"/>
         <source>Trophy manager icons</source>
         <translation>Ikony správcu trofejí</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4171"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4216"/>
         <source>Log</source>
         <translation>Log</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4198"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4243"/>
         <source>Maximum log blocks (0 = no limit)</source>
         <translation>Maximálny počet blokov logu (0 = bez limitu)</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4233"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4278"/>
         <source>Maximum TTY blocks (0 = no limit)</source>
         <translation>Maximálny počet TTY blokov (0 = bez limitu)</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4253"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4298"/>
         <source>Pad Input</source>
         <translation>Vstup gamepadu</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4259"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4304"/>
         <source>Enable Pad Navigation</source>
         <translation>Povoliť navigáciu gamepadom</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4266"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4311"/>
         <source>Allow Global Pad Navigation</source>
         <translation>Povoliť globálnu navigáciu gamepadom</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4297"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4342"/>
         <source>GUI: 0%</source>
         <translation>GUI: 0 %</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4346"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4391"/>
         <source>UI Options</source>
         <translation>Možnosti UI</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4352"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4397"/>
         <source>Show Welcome Screen</source>
         <translation>Zobraziť uvítaciu obrazovku</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4359"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4404"/>
         <source>Show Exit Game Confirmation</source>
         <translation>Zobraziť potvrdenie ukončenia hry</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4366"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4411"/>
         <source>Show PKG/PUP Installation Result</source>
         <translation>Zobraziť výsledok inštalácie PKG/PUP</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4373"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4418"/>
         <source>Show Obsolete Settings Dialog</source>
         <translation>Zobraziť dialóg zastaraných nastavení</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4380"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4425"/>
         <source>Show Duplicate Buttons Dialog</source>
         <translation>Zobraziť dialóg duplicitných tlačidiel</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4387"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4432"/>
         <source>Show Restart Dialog</source>
         <translation>Zobraziť dialóg reštartu</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4413"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4458"/>
         <source>Check for updates on startup</source>
         <translation>Skontrolovať aktualizácie pri spustení</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4425"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4470"/>
         <source>Discord</source>
         <translation>Discord</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4431"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4476"/>
         <source>Use Discord Rich Presence</source>
         <translation>Použiť Discord Rich Presence</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4438"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4483"/>
         <source>Discord Status:</source>
         <translation>Stav Discordu:</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4461"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4506"/>
         <source>Installation ID</source>
         <translation>ID inštalácie</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4467"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4512"/>
         <source>UUID-placeholder</source>
         <translation>UUID-placeholder</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4477"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4522"/>
         <source>Create new ID</source>
         <translation>Vytvoriť nové ID</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4512"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4557"/>
         <source>Debug</source>
         <translation>Debug</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4562"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4607"/>
         <source>Debug Output</source>
         <translation>Ladiaci výstup</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4569"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4614"/>
         <source>Debug Overlay</source>
         <translation>Debug overlay</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4576"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4621"/>
         <source>Disable Asynchronous Memory Manager</source>
         <translation>Zakázať asynchrónny správca pamäte</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4583"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4628"/>
         <source>Disable FIFO Reordering</source>
         <translation>Zakázať preusporiadanie FIFO</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4590"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4635"/>
         <source>Disable Hardware Blending</source>
         <translation>Vypnúť hardvérové miešanie</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4597"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4642"/>
         <source>Disable Hardware ColorSpace Remapping</source>
         <translation>Zakázať hardvérové premapovanie ColorSpace</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4604"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4649"/>
         <source>Disable On-Disk Shader Cache</source>
         <translation>Zakázať shader cache na disku</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4611"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4656"/>
         <source>Disable Video Output</source>
         <translation>Zakázať video výstup</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4618"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4663"/>
         <source>Disable Vulkan Memory Allocator</source>
         <translation>Zakázať Vulkan Memory Allocator</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4625"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4670"/>
         <source>Disable ZCull Occlusion Queries</source>
         <translation>Zakázať ZCull Occlusion Queries</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4632"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4677"/>
         <source>Force CPU Blit Emulation</source>
         <translation>Vynútiť CPU Blit emuláciu</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4639"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4684"/>
         <source>Force GPU Texture Scaling</source>
         <translation>Vynútiť GPU škálovanie textúr</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4646"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4691"/>
         <source>Log Shader Programs</source>
         <translation>Logovať shader programy</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4656"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4701"/>
         <source>Renderdoc Compatibility Mode</source>
         <translation>Renderdoc režim kompatibility</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4663"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4708"/>
         <source>Render Native User Interface</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4670"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4715"/>
         <source>Strict Texture Flushing</source>
         <translation>Striktné vyprázdňovanie textúr</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4677"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4722"/>
         <source>Use High Precision Z-Buffer</source>
         <translation>Použiť Z-Buffer s vysokou presnosťou</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4709"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4754"/>
         <source>Automatically start games after boot</source>
         <translation>Automaticky spustiť hry po nabehnutí</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4716"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4761"/>
         <source>Enable performance report</source>
         <translation>Povoliť správu o výkone</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4723"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4768"/>
         <source>Enable SPU Events Busy Loop</source>
         <translation>Povoliť SPU Events Busy Loop</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4730"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4775"/>
         <source>Hook static functions</source>
         <translation>Zachytávať statické funkcie</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4737"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4782"/>
         <source>MFC Debug</source>
         <translation>MFC ladenie</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4744"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4789"/>
         <source>PPU Debug</source>
         <translation>PPU ladenie</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4751"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4796"/>
         <source>PPU Set DAZ and FTZ</source>
         <translation>PPU nastaviť DAZ a FTZ</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4758"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4803"/>
         <source>SPU Debug</source>
         <translation>SPU ladenie</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4765"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4810"/>
         <source>SPU Profiler</source>
         <translation>SPU profiler</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4788"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4833"/>
         <source>CPU Accuracy</source>
         <translation>Presnosť CPU</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4794"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4839"/>
         <source>Accurate PPU/SPU Cache Line Stores</source>
         <translation>Presné ukladanie PPU/SPU cache line</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4801"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4846"/>
         <source>Accurate PPU Float Condition Control</source>
         <translation>Presné riadenie PPU float podmienok</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4808"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4853"/>
         <source>Accurate PPU Saturation Bit</source>
         <translation>Presný saturačný bit PPU</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4815"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4860"/>
         <source>Accurate PPU Non-Java Mode</source>
         <translation>Presný režim PPU Non-Java</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4822"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4867"/>
         <source>Accurate PPU Vector NaN Handling</source>
         <translation>Presné spracovanie PPU vektorových NaN</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4866"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4911"/>
         <source>Accurate PPU 128 Reservations</source>
         <translation>Presných 128 PPU rezervácií</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4878"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4923"/>
         <source>PPU Thread Count</source>
         <translation>Počet PPU vlákien</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4890"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4935"/>
         <source>LOD Bias Offset</source>
         <translation>Posun LOD Bias</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4919"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4964"/>
         <source>Vulkan Queue Scheduler</source>
         <translation>Vulkan plánovač frontu</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4931"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4976"/>
         <source>Framebuffer Aliasing Heuristic Bias</source>
         <translation>Heuristická odchýlka aliasingu framebufferu</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4943"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4988"/>
         <source>Log Levels</source>
         <translation>Úrovne logu</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4965"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="5010"/>
         <source>Debug Overlay For Pad Input</source>
         <translation>Debug overlay pre vstup gamepadu</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="4972"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="5017"/>
         <source>Debug Overlay For Mouse Input</source>
         <translation>Ladiaci overlay pre vstup myši</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="5052"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.ui" line="5097"/>
         <source>Point your mouse at an option to display a description in here.
 
 
@@ -18947,202 +19011,208 @@ Každá možnosť výrazne závisí od hry a od tvojho CPU, odporúča sa vyskú
     </message>
     <message>
         <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1137"/>
+        <source>Voice Chat Microphone: %0 %</source>
+        <comment>Voice chat microphone volume</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1140"/>
         <source>Audio Buffer Duration: %0 ms</source>
         <comment>Audio buffer duration</comment>
         <translation>Trvanie audio bufferu: %0 ms</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1140"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1143"/>
         <source>Time Stretching Threshold: %0 %</source>
         <comment>Time stretching threshold</comment>
         <translation>Prah časového naťahovania: %0 %</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1161"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1164"/>
         <source>None</source>
         <comment>Camera Device</comment>
         <translation>Žiadne</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1162"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1165"/>
         <source>Default</source>
         <comment>Camera Device</comment>
         <translation>Predvolené</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1338"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1341"/>
         <source>dd MMM yyyy HH:mm</source>
         <translation>dd MMM yyyy HH:mm</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1347"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1350"/>
         <source>Maximum size: %0 MB</source>
         <comment>Maximum cache size</comment>
         <translation>Maximálna veľkosť: %0 MB</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1488"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1494"/>
         <source>Unlimited (Default)</source>
         <comment>Max SPURS threads</comment>
         <translation>Neobmedzené (predvolené)</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1509"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1515"/>
         <source>%0 Hz</source>
         <comment>VBlank rate</comment>
         <translation>%0 Hz</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1525"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1531"/>
         <source>%0 %</source>
         <comment>Clocks scale</comment>
         <translation>%0 %</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1592"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1598"/>
         <source>Do not touch libsysutil libs, development purposes only, will cause game crashes.</source>
         <translation>Nedotýkaj sa libsysutil knižníc, len na vývojové účely, spôsobí pády hier.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1599"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1605"/>
         <source>Search libraries</source>
         <comment>Library search box</comment>
         <translation>Hľadať knižnice</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1710"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1716"/>
         <source>All (%1)</source>
         <comment>Max LLVM Compile Threads</comment>
         <translation>Všetky (%1)</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1713"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1719"/>
         <source>Auto</source>
         <comment>Max Shader Compile Threads</comment>
         <translation>Automaticky</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1812"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1818"/>
         <source>Update Interval: %0 ms</source>
         <comment>Performance overlay update interval</comment>
         <translation>Interval aktualizácie: %0 ms</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1815"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1821"/>
         <source>Font Size: %0 px</source>
         <comment>Performance overlay font size</comment>
         <translation>Veľkosť písma: %0 px</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1818"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1824"/>
         <source>Opacity: %0 %</source>
         <comment>Performance overlay opacity</comment>
         <translation>Nepriehľadnosť: %0 %</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1821"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1827"/>
         <source>Framerate datapoints: %0</source>
         <comment>Framerate graph datapoints</comment>
         <translation>Údajové body framerate: %0</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1824"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1830"/>
         <source>Frametime datapoints: %0</source>
         <comment>Frametime graph datapoints</comment>
         <translation>Údajové body frametime: %0</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1827"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1833"/>
         <source>Background darkening: %0 %</source>
         <comment>Shader load background darkening</comment>
         <translation>Stmavenie pozadia: %0 %</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1830"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1836"/>
         <source>Background blur: %0 %</source>
         <comment>Shader load background blur</comment>
         <translation>Rozmazanie pozadia: %0 %</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1835"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1841"/>
         <source>%</source>
         <comment>Performance overlay margin x</comment>
         <translation>%</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1838"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1844"/>
         <source>%</source>
         <comment>Performance overlay margin y</comment>
         <translation>%</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1954"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1960"/>
         <source>My Game</source>
         <comment>Game window title</comment>
         <translation>Moja hra</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1989"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1995"/>
         <source>GPU Model</source>
         <comment>Game window title</comment>
         <translation>Model GPU</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1990"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1996"/>
         <source>CPU Model</source>
         <comment>Game window title</comment>
         <translation>Model CPU</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1991"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1997"/>
         <source>Thread Count</source>
         <comment>Game window title</comment>
         <translation>Počet vlákien</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1992"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1998"/>
         <source>System Memory</source>
         <comment>Game window title</comment>
         <translation>Systémová pamäť</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1993"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1999"/>
         <source>Framerate</source>
         <comment>Game window title</comment>
         <translation>Framerate</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1994"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="2000"/>
         <source>Renderer</source>
         <comment>Game window title</comment>
         <translation>Renderer</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1995"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="2001"/>
         <source>Title</source>
         <comment>Game window title</comment>
         <translation>Názov</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1996"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="2002"/>
         <source>Title ID</source>
         <comment>Game window title</comment>
         <translation>Title ID</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1997"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="2003"/>
         <source>RPCS3 Version</source>
         <comment>Game window title</comment>
         <translation>Verzia RPCS3</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="1998"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="2004"/>
         <source>Architecture</source>
         <comment>Game window title</comment>
         <translation>Architektúra</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="2008"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="2014"/>
         <source>Glossary:
 
 %0
@@ -19160,106 +19230,106 @@ Náhľad:
 </translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="2015"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="2021"/>
         <source>Game Window Title Format</source>
         <comment>Game window title</comment>
         <translation>Formát názvu okna hry</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="2083"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="2089"/>
         <source>User Interface: %0 %</source>
         <comment>GUI volume</comment>
         <translation>Používateľské rozhranie: %0 %</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="2114"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="2120"/>
         <source>Error</source>
         <translation>Chyba</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="2114"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="2120"/>
         <source>Failed to create new installation ID!</source>
         <translation>Nepodarilo sa vytvoriť nové inštalačné ID!</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="2175"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="2181"/>
         <source>Yes</source>
         <comment>Updates</comment>
         <translation>Áno</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="2176"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="2182"/>
         <source>Background</source>
         <comment>Updates</comment>
         <translation>Pozadie</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="2177"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="2183"/>
         <source>Automatic</source>
         <comment>Updates</comment>
         <translation>Automaticky</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="2178"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="2184"/>
         <source>No</source>
         <comment>Updates</comment>
         <translation>Nie</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="2253"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="2259"/>
         <source>Choose gamelist icon color</source>
         <comment>Settings: color dialog</comment>
         <translation>Zvoľ farbu ikony zoznamu hier</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="2257"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="2263"/>
         <source>Choose save manager icon color</source>
         <comment>Settings: color dialog</comment>
         <translation>Zvoľ farbu ikony správcu uložení</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="2261"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="2267"/>
         <source>Choose trophy manager icon color</source>
         <comment>Settings: color dialog</comment>
         <translation>Zvoľ farbu ikony správcu trofejí</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="2319"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="2325"/>
         <source>Always Enabled</source>
         <comment>Accurate PPU 128 Reservations</comment>
         <translation>Vždy povolené</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="2320"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="2326"/>
         <source>Disabled</source>
         <comment>Accurate PPU 128 Reservations</comment>
         <translation>Zakázané</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="2424"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="2430"/>
         <source>None</source>
         <comment>Stylesheets</comment>
         <translation>Žiadne</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="2429"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="2435"/>
         <source>Native (%0)</source>
         <comment>Stylesheets</comment>
         <translation>Natívne (%0)</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="2432"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="2438"/>
         <source>Default (Bright)</source>
         <comment>Stylesheets</comment>
         <translation>Predvolené (svetlé)</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="2488"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="2494"/>
         <source>Remove obsolete settings?</source>
         <translation>Odstrániť zastarané nastavenia?</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="2489"/>
+        <location filename="rpcs3/rpcs3qt/settings_dialog.cpp" line="2495"/>
         <source>Your config file contains one or more obsolete entries.&lt;br&gt;Consider that a removal might render them invalid for other versions of RPCS3.&lt;br&gt;&lt;br&gt;Do you wish to let the program remove them for you now?&lt;br&gt;This change will only be final when you save the config.</source>
         <translation>Tvoj konfiguračný súbor obsahuje jednu alebo viac zastaraných položiek.&lt;br&gt;Maj na pamäti, že ich odstránenie ich môže zneplatniť pre iné verzie RPCS3.&lt;br&gt;&lt;br&gt;Chceš, aby ich program teraz za teba odstránil?&lt;br&gt;Táto zmena bude konečná až po uložení konfigurácie.</translation>
     </message>
@@ -19285,131 +19355,136 @@ Náhľad:
 <context>
     <name>shortcut_settings</name>
     <message>
-        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="66"/>
+        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="67"/>
         <source>Start</source>
         <translation>Start</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="67"/>
-        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="80"/>
+        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="68"/>
+        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="81"/>
         <source>Stop/Exit Game</source>
         <translation>Zastaviť/ukončiť hru</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="68"/>
+        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="69"/>
         <source>Pause</source>
         <translation>Pozastaviť</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="69"/>
-        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="86"/>
+        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="70"/>
+        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="87"/>
         <source>Restart</source>
         <translation>Reštartovať</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="70"/>
-        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="73"/>
+        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="71"/>
+        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="74"/>
         <source>Toggle Fullscreen</source>
         <translation>Prepnúť celú obrazovku</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="71"/>
-        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="74"/>
+        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="72"/>
+        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="75"/>
         <source>Exit Fullscreen</source>
         <translation>Ukončiť celú obrazovku</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="72"/>
+        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="73"/>
         <source>Refresh</source>
         <translation>Obnoviť</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="75"/>
+        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="76"/>
         <source>Add Log Mark</source>
         <translation>Pridať značku logu</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="76"/>
+        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="77"/>
         <source>Mouse lock</source>
         <translation>Zámok myši</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="77"/>
+        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="78"/>
         <source>Start/Stop Recording</source>
         <translation>Spustiť/Zastaviť nahrávanie</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="78"/>
+        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="79"/>
         <source>Screenshot</source>
         <translation>Snímka obrazovky</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="79"/>
+        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="80"/>
         <source>Pause/Play</source>
         <translation>Pozastaviť/Prehrať</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="81"/>
+        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="82"/>
         <source>Savestate</source>
         <translation>Savestate</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="82"/>
+        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="83"/>
         <source>Savestate 1</source>
         <translation>Savestate 1</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="83"/>
+        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="84"/>
         <source>Savestate 2</source>
         <translation>Savestate 2</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="84"/>
+        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="85"/>
         <source>Savestate 3</source>
         <translation>Savestate 3</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="85"/>
+        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="86"/>
         <source>Savestate 4</source>
         <translation>Savestate 4</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="87"/>
+        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="88"/>
         <source>RSX Capture</source>
         <translation>RSX Capture</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="88"/>
+        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="89"/>
         <source>Toggle Framelimit</source>
         <translation>Prepnúť obmedzenie snímok</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="89"/>
+        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="90"/>
         <source>Toggle Keyboard</source>
         <translation>Prepnúť klávesnicu</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="90"/>
+        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="91"/>
         <source>Open Home Menu</source>
         <translation>Otvoriť Home Menu</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="91"/>
+        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="92"/>
         <source>Mute/Unmute Audio</source>
         <translation>Stlmiť/Obnoviť zvuk</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="92"/>
+        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="93"/>
         <source>Volume Up</source>
         <translation>Zvýšiť hlasitosť</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="93"/>
+        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="94"/>
         <source>Volume Down</source>
         <translation>Znížiť hlasitosť</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="94"/>
+        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="95"/>
+        <source>Mute/Unmute Voice Chat Microphone</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="rpcs3/rpcs3qt/shortcut_settings.cpp" line="96"/>
         <source>Toggle Mouse-based Gyro</source>
         <translation>Prepnúť gyroskop ovládaný myšou</translation>
     </message>
