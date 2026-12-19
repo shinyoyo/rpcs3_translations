@@ -14739,7 +14739,7 @@ Izvoz nevažećih zakrpa nije dopušten.</translation>
     <name>patch_manager_dialog</name>
     <message>
         <location filename="rpcs3/rpcs3qt/patch_manager_dialog.ui" line="17"/>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1032"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1010"/>
         <source>Patch Manager</source>
         <translation>Upravitelj Zakrpa</translation>
     </message>
@@ -14810,12 +14810,12 @@ Izvoz nevažećih zakrpa nije dopušten.</translation>
         <translation>N/A</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="229"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="207"/>
         <source>Incompatible patches detected</source>
         <translation>Otkrivene nekompatibilne zakrpe</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="230"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="208"/>
         <source>Some of your patches are not compatible with the current version of RPCS3&apos;s Patch Manager.
 
 Make sure that all the patches located in &quot;%0&quot; contain the proper formatting that is required for the Patch Manager Version %1.</source>
@@ -14824,94 +14824,94 @@ Make sure that all the patches located in &quot;%0&quot; contain the proper form
 Provjerite sadrže li sve zakrpe koje se nalaze u &quot;%0&quot; ispravno formatiranje koje je potrebno za Upravitelj Zakrpa pod Verzijom %1.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="890"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="868"/>
         <source>Show Patch File</source>
         <translation>Prikaži Datoteku Zakrpe</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="901"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="879"/>
         <source>Remove Patch</source>
         <translation>Ukloni Zakrpu</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="905"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="883"/>
         <source>Remove Patch?</source>
         <translation>Ukloni Zakrpu?</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="906"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="884"/>
         <source>Do you really want to remove the selected patch?
 This action is immediate and irreversible!</source>
         <translation>Želite li zaista ukloniti odabranu zakrpu?
 Ova je radnja trenutna i nepovratna!</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="917"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="895"/>
         <source>Success</source>
         <translation>Uspjeh</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="917"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="895"/>
         <source>The patch was successfully removed!</source>
         <translation>Zakrpa je uspješno uklonjena!</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="923"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="901"/>
         <source>Failure</source>
         <translation>Neuspjeh</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="923"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="901"/>
         <source>The patch could not be removed!</source>
         <translation>Zakrpa nije mogla bit uklonjena!</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="937"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="915"/>
         <source>Collapse</source>
         <translation>Sažmi</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="948"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="926"/>
         <source>Expand Children</source>
         <translation>Proširi mlađe</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="958"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="936"/>
         <source>Collapse Children</source>
         <translation>Sažmi mlađe</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="971"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="949"/>
         <source>Expand</source>
         <translation>Proširi</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="982"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="960"/>
         <source>Expand All</source>
         <translation>Proširi Sve</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="986"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="964"/>
         <source>Collapse All</source>
         <translation>Sažmi Sve</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1032"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1010"/>
         <source>What do you want to do with the patch file?</source>
         <translation>Što želiš učiniti s datotekom zakrpe?</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1033"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1011"/>
         <source>Import</source>
         <translation>Uvoz</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1034"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1012"/>
         <source>Validate</source>
         <translation>Potvrdite</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1070"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1048"/>
         <source>
 
 Log:
@@ -14922,34 +14922,34 @@ Zapis:
 %0</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1074"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1052"/>
         <source>Nothing to import</source>
         <translation>Ništa za uvoz</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1074"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1052"/>
         <source>None of the found %0 patches were imported.%1</source>
         <translation>Nijedna od pronađenih %0 zakrpa nije uvezena.%1</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1079"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1057"/>
         <source>Import successful</source>
         <translation>Uvoz uspješan</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1079"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1057"/>
         <source>Imported %0/%1 patches to:
 %2%3</source>
         <translation>Uvezeno %0/%1 zakrpa u:
 %2%3</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1085"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1063"/>
         <source>Import failed</source>
         <translation>Uvoz neuspješan</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1085"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1063"/>
         <source>The patch file could not be imported.
 
 Log:
@@ -14960,25 +14960,25 @@ Zapisnik:
 %0</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1090"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1068"/>
         <source>Validation successful</source>
         <translation>Potvrđivanje uspješno</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1090"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1068"/>
         <source>The patch file passed the validation.</source>
         <translation>Datoteka zakrpe je prošla validaciju.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1100"/>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1105"/>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1326"/>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1331"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1078"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1083"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1304"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1309"/>
         <source>Validation failed</source>
         <translation>Potvrđivanje nije uspjelo</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1100"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1078"/>
         <source>Errors were found in the patch file.
 
 Log:
@@ -14989,39 +14989,39 @@ Zapisnik:
 %0</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1104"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1082"/>
         <source>Errors were found in the patch file.</source>
         <translation>U datoteci zakrpe pronađene su greške.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1106"/>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1332"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1084"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1310"/>
         <source>To see the error log, please click &quot;Show Details&quot;.</source>
         <translation>Za pregled zapisnika pogrešaka kliknite &quot;Prikaži detalje&quot;.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1173"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1151"/>
         <source>Downloading latest patches</source>
         <translation>Preuzimanje najnovijih zakrpa</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1216"/>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1317"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1194"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1295"/>
         <source>Download successful</source>
         <translation>Preuzimanje uspješno</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1216"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1194"/>
         <source>Your patch file is already up to date.</source>
         <translation>Vaša datoteka zakrpe je već ažurirana.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1231"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1209"/>
         <source>Update patches?</source>
         <translation>Ažuriranje zakrpa?</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1231"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1209"/>
         <source>New patches are available.
 
 Do you want to update?</source>
@@ -15030,12 +15030,12 @@ Do you want to update?</source>
 Želite li ažurirati?</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1317"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1295"/>
         <source>Your patch file is now up to date</source>
         <translation>Vaša datoteka zakrpe je već ažurirana</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1326"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1304"/>
         <source>Errors were found in the downloaded patch file.
 
 Log:
@@ -15046,7 +15046,7 @@ Zapisnik:
 %0</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1330"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1308"/>
         <source>Errors were found in the downloaded patch file.</source>
         <translation>U preuzetoj datoteci zakrpe pronađene su pogreške.</translation>
     </message>

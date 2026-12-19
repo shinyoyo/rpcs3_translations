@@ -14840,7 +14840,7 @@ No és possible exportar correccions no vàlides.</translation>
     <name>patch_manager_dialog</name>
     <message>
         <location filename="rpcs3/rpcs3qt/patch_manager_dialog.ui" line="17"/>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1032"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1010"/>
         <source>Patch Manager</source>
         <translation>Administrador de correccions</translation>
     </message>
@@ -14911,12 +14911,12 @@ No és possible exportar correccions no vàlides.</translation>
         <translation>N/A</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="229"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="207"/>
         <source>Incompatible patches detected</source>
         <translation>S&apos;han detectat correccions incompatibles</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="230"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="208"/>
         <source>Some of your patches are not compatible with the current version of RPCS3&apos;s Patch Manager.
 
 Make sure that all the patches located in &quot;%0&quot; contain the proper formatting that is required for the Patch Manager Version %1.</source>
@@ -14925,94 +14925,94 @@ Make sure that all the patches located in &quot;%0&quot; contain the proper form
 Assegura&apos;t que totes les correccions es troben a &quot;%0&quot; amb el format adequat que necessita la versió %1 del gestor de correccions.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="890"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="868"/>
         <source>Show Patch File</source>
         <translation>Mostra el fitxer de correcció</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="901"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="879"/>
         <source>Remove Patch</source>
         <translation>Elimina el truc</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="905"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="883"/>
         <source>Remove Patch?</source>
         <translation>Elimina la correcció?</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="906"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="884"/>
         <source>Do you really want to remove the selected patch?
 This action is immediate and irreversible!</source>
         <translation>Estàs segur que vols eliminar la correcció seleccionada?
 Aquesta acció és immediata i irreversible!</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="917"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="895"/>
         <source>Success</source>
         <translation>Realitzat amb èxit</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="917"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="895"/>
         <source>The patch was successfully removed!</source>
         <translation>La correcció s&apos;ha suprimit correctament!</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="923"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="901"/>
         <source>Failure</source>
         <translation>Error</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="923"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="901"/>
         <source>The patch could not be removed!</source>
         <translation>No s&apos;ha pogut eliminar aquesta correcció!</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="937"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="915"/>
         <source>Collapse</source>
         <translation>Col·lapsa</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="948"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="926"/>
         <source>Expand Children</source>
         <translation>Expandeix els elements secundaris</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="958"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="936"/>
         <source>Collapse Children</source>
         <translation>Contrau els elements secundaris</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="971"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="949"/>
         <source>Expand</source>
         <translation>Expandeix</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="982"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="960"/>
         <source>Expand All</source>
         <translation>Expandeix-ho tot</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="986"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="964"/>
         <source>Collapse All</source>
         <translation>Contrau tot</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1032"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1010"/>
         <source>What do you want to do with the patch file?</source>
         <translation>Que vols fer amb el fitxer de la correcció?</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1033"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1011"/>
         <source>Import</source>
         <translation>Importar</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1034"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1012"/>
         <source>Validate</source>
         <translation>Valida</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1070"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1048"/>
         <source>
 
 Log:
@@ -15023,34 +15023,34 @@ Registre:
 %0</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1074"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1052"/>
         <source>Nothing to import</source>
         <translation>Res per importar</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1074"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1052"/>
         <source>None of the found %0 patches were imported.%1</source>
         <translation>Cap de les correccions %0 s&apos;ha importat.%1</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1079"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1057"/>
         <source>Import successful</source>
         <translation>Importació amb èxit</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1079"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1057"/>
         <source>Imported %0/%1 patches to:
 %2%3</source>
         <translation>S&apos;han importat %0/%1 correccions a:
 %2%3</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1085"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1063"/>
         <source>Import failed</source>
         <translation>Error en l&apos;importació</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1085"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1063"/>
         <source>The patch file could not be imported.
 
 Log:
@@ -15061,25 +15061,25 @@ Registre:
 %0</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1090"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1068"/>
         <source>Validation successful</source>
         <translation>Validació acabada</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1090"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1068"/>
         <source>The patch file passed the validation.</source>
         <translation>El fitxer de correccions ha passat la validació.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1100"/>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1105"/>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1326"/>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1331"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1078"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1083"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1304"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1309"/>
         <source>Validation failed</source>
         <translation>Error de validació</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1100"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1078"/>
         <source>Errors were found in the patch file.
 
 Log:
@@ -15090,39 +15090,39 @@ Registre:
 %0</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1104"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1082"/>
         <source>Errors were found in the patch file.</source>
         <translation>S&apos;han trobat errors en el fitxer de correccions.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1106"/>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1332"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1084"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1310"/>
         <source>To see the error log, please click &quot;Show Details&quot;.</source>
         <translation>Per veure el registre d&apos;errors, clica a &quot;Mostra detalls&quot;.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1173"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1151"/>
         <source>Downloading latest patches</source>
         <translation>Descarregant les últimes correccions</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1216"/>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1317"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1194"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1295"/>
         <source>Download successful</source>
         <translation>Descàrrega correcta</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1216"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1194"/>
         <source>Your patch file is already up to date.</source>
         <translation>El teu fitxer de correcció ja està actualitzat a l&apos;última versió.</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1231"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1209"/>
         <source>Update patches?</source>
         <translation>Actualitzar les correccions?</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1231"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1209"/>
         <source>New patches are available.
 
 Do you want to update?</source>
@@ -15131,12 +15131,12 @@ Do you want to update?</source>
 Vols actualitzar?</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1317"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1295"/>
         <source>Your patch file is now up to date</source>
         <translation>El teu fitxer de correccions ha sigut actualitzat</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1326"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1304"/>
         <source>Errors were found in the downloaded patch file.
 
 Log:
@@ -15147,7 +15147,7 @@ Registre:
 %0</translation>
     </message>
     <message>
-        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1330"/>
+        <location filename="rpcs3/rpcs3qt/patch_manager_dialog.cpp" line="1308"/>
         <source>Errors were found in the downloaded patch file.</source>
         <translation>S&apos;han trobat errors en el fitxer de correccions descarregat.</translation>
     </message>
